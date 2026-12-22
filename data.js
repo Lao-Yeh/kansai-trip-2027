@@ -1056,7 +1056,7 @@ window.TRIP_DATA = {
       id: 5,
       date: "01/11",
       weekday: { zh: "週一", en: "Mon" },
-      title: { zh: "八阪神社・Namba Parks・日本橋動漫街・新世界", en: "Yasaka Shrine · Namba Parks · Den Den Town · Shinsekai" },
+      title: { zh: "八阪神社・Namba Parks・松のや・日本橋・新世界", en: "Yasaka Shrine · Namba Parks · Matsunoya · Den Den Town · Shinsekai" },
       area: { zh: "大國町 → 難波 → 日本橋 → 新世界", en: "Daikokucho → Namba → Nipponbashi → Shinsekai" },
       badges: [],
       routeStartAtHotel: true,
@@ -1082,7 +1082,7 @@ window.TRIP_DATA = {
           mapQuery: "難波八阪神社 大阪"
         },
         {
-          time: "11:00 – 13:15",
+          time: "11:00 – 12:30",
           coords: [34.6615, 135.5019],
           transitBefore: {
             time: "10:50 – 11:00",
@@ -1092,8 +1092,8 @@ window.TRIP_DATA = {
           jpName: "なんばパークス",
           hours: { zh: "商場 11:00–21:00（餐廳多至 22:00）", en: "Mall 11:00–21:00 (Dining ~22:00)" },
           desc: {
-            zh: "梯田空中花園購物商場，11:00 準時開門好逛不擠，中午剛好順便在商場或相連的難波 CITY 用午餐！",
-            en: "Terraced rooftop garden mall opening right at 11:00—easy to browse and grab lunch here or in connected Namba CITY!"
+            zh: "梯田空中花園購物商場，11:00 準時開門好逛不擠，順逛相連的難波 CITY 3COINS 與 Seria，逛完步行 5 分鐘吃松のや午餐！",
+            en: "Terraced rooftop garden mall opening right at 11:00—browse connected Namba CITY (3COINS & Seria), then walk 5 min to Matsunoya for lunch!"
           },
           spotList: {
             key: "day5_nambaparks_spots",
@@ -1121,11 +1121,31 @@ window.TRIP_DATA = {
           mapQuery: "なんばパークス 大阪"
         },
         {
-          time: "13:20 – 17:35",
+          time: "12:35 – 13:30",
+          coords: [34.6633, 135.5040],
+          transitBefore: {
+            time: "12:30 – 12:35",
+            steps: [{ mode: "walk", zh: "🚶 往東步行 5–6 分至なんさん通り", en: "🚶 Walk 5–6m east to Nansan-dori" }]
+          },
+          name: { zh: "午餐：松のや Matsunoya（なんさん通り店）", en: "Lunch: Matsunoya (Nansan-dori)" },
+          jpName: "松のや なんさん通り店（大阪市中央区難波千日前8-12 1F）",
+          hours: { zh: "24 小時營業（全年無休）", en: "Open 24 Hours (Daily)" },
+          desc: {
+            zh: "平價超高 CP 值日式現炸連鎖店，位在 Namba Parks 與日本橋動漫街正中間完全順路！內用定食白飯與海帶味噌湯可免費續；你和爸爸可點招牌厚切炸豬排（ロースかつ），媽媽則有酥炸嫩雞柳（ささみかつ）、炸雞腿排（チキンかつ）、親子雞柳丼、炸蝦（海老フライ）與海鮮拼盤（附湯為無豬肉的一般味噌湯；⚠️ 炸物共用油鍋）。",
+            en: "High-value Japanese katsu chain right between Namba Parks & Den Den Town! Free rice & miso soup refills for dine-in sets. Classic pork katsu for you & Dad, plus chicken tenderloin katsu (sasami), chicken thigh katsu, fried shrimp & seafood combos with standard pork-free miso soup for Mom (⚠️ shared fryer oil)."
+          },
+          externalLink: {
+            url: "https://www.matsuyafoods.co.jp/matsunoya/menu/",
+            label: { zh: "📖 查看松のや官方菜單", en: "📖 View Matsunoya Official Menu" }
+          },
+          mapQuery: "松のや なんさん通り店 大阪市中央区難波千日前8-12"
+        },
+        {
+          time: "13:35 – 17:35",
           coords: [34.6598, 135.5056],
           transitBefore: {
-            time: "13:15 – 13:20",
-            steps: [{ mode: "walk", zh: "🚶 步行 5 分直達日本橋動漫街", en: "🚶 Walk 5m to Den Den Town" }]
+            time: "13:30 – 13:35",
+            steps: [{ mode: "walk", zh: "🚶 步行 4 分直達日本橋動漫街", en: "🚶 Walk 4m straight to Den Den Town" }]
           },
           name: { zh: "日本橋動漫電器街", en: "Den Den Town (Nipponbashi)" },
           jpName: "日本橋でんでんタウン",
@@ -1355,64 +1375,65 @@ window.TRIP_DATA = {
       id: 7,
       date: "01/13",
       weekday: { zh: "週三", en: "Wed" },
-      title: { zh: "大丸心齋橋・PARCO・阿倍野 300 夜景＆Q's Mall", en: "Daimaru & PARCO · Abeno 300 Night View & Q's Mall" },
-      area: { zh: "心齋橋 → 天王寺阿倍野", en: "Shinsaibashi → Tennoji Abeno" },
+      title: { zh: "Seiko 旗艦店・CoCo壹番屋・PARCO・大丸・阿倍野夜景", en: "Seiko Boutique · CoCo Curry · PARCO & Daimaru · Abeno 300" },
+      area: { zh: "心齋橋北 → 心齋橋 → 天王寺阿倍野", en: "North Shinsaibashi → Shinsaibashi → Tennoji Abeno" },
       badges: [],
       routeStartAtHotel: true,
       routeEndAtHotel: true,
       stops: [
         {
-          time: "10:00 – 12:30",
-          coords: [34.6732, 135.5013],
+          time: "11:00 – 11:45",
+          coords: [34.6762, 135.5001],
           transitBefore: {
-            time: "09:40 – 10:00",
+            time: "10:35 – 11:00",
             steps: [
               { mode: "walk", zh: "🚶 步行 3 分至岸里站", en: "🚶 Walk 3m to Kishinosato" },
               { mode: "metro", zh: "🚇 捷運・四橋線：岸里 → 四橋 (8分)", en: "🚇 Yotsubashi Metro: Kishinosato → Yotsubashi (8m)" },
-              { mode: "walk", zh: "🚶 地下街步行 5 分直通大丸心齋橋", en: "🚶 Underground walk 5m to Daimaru" }
+              { mode: "walk", zh: "🚶 步行 5 分（往心齋橋北・御堂筋）", en: "🚶 Walk 5m to Midosuji / Minamisenba" }
             ]
           },
-          name: { zh: "大丸心齋橋", en: "Daimaru Shinsaibashi" },
-          jpName: "大丸心斎橋店 本館",
-          hours: { zh: "10:00 – 20:00（無休）", en: "10:00 – 20:00 (Daily)" },
-          spotList: {
-            key: "day7_daimaru_spots",
-            title: { zh: "大丸心齋橋必逛清單（本館 9F）", en: "Daimaru Shinsaibashi Must-Visits (9F)" },
-            groups: [
-              {
-                heading: { zh: "🛍️ 商店", en: "🛍️ Shops" },
-                items: [
-                  {
-                    id: "jump_shop_shinsaibashi",
-                    name: { zh: "JUMP SHOP 心齋橋店（9F）", en: "JUMP SHOP Shinsaibashi (9F)" },
-                    meta: { zh: "10:00–20:00 · 週刊少年 JUMP 官方旗艦店（海賊王、咒術、排球少年等）", en: "10:00–20:00 · Official Shonen Jump merch store" },
-                    mapQuery: "JUMP SHOP 心斎橋店 大丸心斎橋店"
-                  },
-                  {
-                    id: "pokemon_dx",
-                    name: { zh: "寶可夢中心大阪 DX（9F）", en: "Pokemon Center Osaka DX (9F)" },
-                    meta: { zh: "10:00–20:00 · 關西大型寶可夢旗艦店，旁有寶可夢咖啡廳", en: "10:00–20:00 · Large Pokemon flagship next to Pokemon Cafe" },
-                    mapQuery: "ポケモンセンターオーサカDX 大丸心斎橋店"
-                  },
-                  {
-                    id: "kirby_daimaru",
-                    name: { zh: "9F 角色周邊區（星之卡比等）", en: "9F Character Goods Area (Kirby & more)" },
-                    meta: { zh: "10:00–20:00 · 同層 9F 集結動漫與角色專櫃，滿 ¥5,000 可退稅", en: "10:00–20:00 · Same 9F character zone · Tax-free ¥5,000+" },
-                    mapQuery: "大丸心斎橋店 本館"
-                  }
-                ]
-              }
-            ]
+          name: { zh: "Seiko Boutique Osaka Shinsaibashi（精工大阪心齋橋旗艦店）", en: "Seiko Boutique Osaka Shinsaibashi" },
+          jpName: "セイコーブティック 大阪心斎橋（中央区南船場4-3-11 大阪豊田ビル 1F）",
+          hours: { zh: "11:00 – 19:00（不定休）", en: "11:00 – 19:00 (Irregular holidays)" },
+          desc: {
+            zh: "位於心齋橋御堂筋大道上的 Seiko 官方直營旗艦店（緊鄰 Grand Seiko 旗艦店），精選 Prospex、Presage、Astron、5 Sports 與日本／旗艦店限定錶款！滿額出示護照正本可辦免稅（Tax-Free）。",
+            en: "Official Seiko flagship boutique along Midosuji Avenue (next to Grand Seiko Boutique), showcasing Prospex, Presage, Astron, 5 Sports & boutique exclusives! Tax-free with original passport."
           },
-          tip: { zh: "大丸本館與隔壁「心齋橋 PARCO」有室內連通道直接相通，完全免吹風！", en: "Directly connected indoors to neighboring Shinsaibashi PARCO!" },
-          mapQuery: "大丸心斎橋店 本館"
+          tip: { zh: "💡 11:00 開門直接逛最從容，逛完過御堂筋 2 分鐘就到 CoCo 壹番屋吃午餐，接著往南一路逛 PARCO → 大丸 → 心齋橋筋完全零折返！", en: "💡 Arrive right at 11:00 opening, then cross Midosuji (2m) for CoCo Curry lunch and stroll straight south to PARCO, Daimaru & Shinsaibashi-suji with zero backtracking!" },
+          mapQuery: "セイコーブティック 大阪心斎橋 大阪市中央区南船場4-3-11"
         },
         {
-          time: "12:35 – 15:30",
+          time: "11:50 – 12:45",
+          coords: [34.6766, 135.5010],
+          transitBefore: {
+            time: "11:45 – 11:50",
+            steps: [{ mode: "walk", zh: "🚶 過御堂筋步行 2 分（Seiko 斜對面）", en: "🚶 Cross Midosuji, walk 2m (across from Seiko)" }]
+          },
+          name: { zh: "午餐：CoCo壹番屋（中央区南船場三丁目店）", en: "Lunch: CoCo Ichibanya (Minamisenba 3-chome)" },
+          jpName: "カレーハウスCoCo壱番屋 中央区南船場三丁目店（中央区南船場3-11-26 1F）",
+          hours: { zh: "11:00 – 22:00（L.O. 22:00）", en: "11:00 – 22:00 (L.O. 22:00)" },
+          desc: {
+            zh: "就在 Seiko 旗艦店過馬路 2 分鐘的人氣日本連鎖咖哩！11:50 搶在 12:00 上班族午休前入座免排隊。飯量、辣度與配料皆可客製；⚠️ 一般原味咖哩醬（ポークソース）含豬肉，媽媽請點「ココイチベジカレー（全植物性蔬菜咖哩醬，0 豬 0 牛）」再自由加點酥脆雞排（パリパリチキン）／炸雞／海鮮（海の幸）／炸魚排！",
+            en: "Popular Japanese curry chain just 2 min across Midosuji from Seiko! Arrive at 11:50 to beat the noon rush. ⚠️ Standard Pork Sauce contains pork—for Mom, pick the plant-based Vegetarian Curry Sauce (0 pork/beef) and add Crispy Chicken, Fried Chicken, Seafood or Fried Fish toppings!"
+          },
+          externalLink: {
+            url: {
+              zh: "https://www.ichibanya.co.jp/menu/",
+              en: "https://www.ichibanya.co.jp/english/"
+            },
+            label: {
+              zh: "📖 開啟日本 CoCo壹番屋官方菜單",
+              en: "📖 Open CoCo Ichibanya Official Menu"
+            }
+          },
+          mapQuery: "カレーハウスCoCo壱番屋 中央区南船場三丁目店"
+        },
+        {
+          time: "12:50 – 14:25",
           coords: [34.6739, 135.5011],
           transitBefore: {
-            time: "12:30 – 12:35",
-            steps: [{ mode: "walk", zh: "🚶 館內連通道步行 2 分直達 PARCO", en: "🚶 Indoor bridge 2m directly to PARCO" }]
+            time: "12:45 – 12:50",
+            steps: [{ mode: "walk", zh: "🚶 往南步行 4 分直達心齋橋 PARCO", en: "🚶 Walk 4m south to Shinsaibashi PARCO" }]
           },
           name: { zh: "心齋橋 PARCO", en: "Shinsaibashi PARCO" },
           jpName: "心斎橋PARCO",
@@ -1466,11 +1487,53 @@ window.TRIP_DATA = {
           mapQuery: "心斎橋PARCO"
         },
         {
-          time: "15:35 – 17:05",
+          time: "14:30 – 15:50",
+          coords: [34.6732, 135.5013],
+          transitBefore: {
+            time: "14:25 – 14:30",
+            steps: [{ mode: "walk", zh: "🚶 館內連通道步行 2 分直通大丸心齋橋", en: "🚶 Indoor bridge 2m directly to Daimaru" }]
+          },
+          name: { zh: "大丸心齋橋", en: "Daimaru Shinsaibashi" },
+          jpName: "大丸心斎橋店 本館",
+          hours: { zh: "10:00 – 20:00（無休）", en: "10:00 – 20:00 (Daily)" },
+          spotList: {
+            key: "day7_daimaru_spots",
+            title: { zh: "大丸心齋橋必逛清單（本館 9F）", en: "Daimaru Shinsaibashi Must-Visits (9F)" },
+            groups: [
+              {
+                heading: { zh: "🛍️ 商店", en: "🛍️ Shops" },
+                items: [
+                  {
+                    id: "jump_shop_shinsaibashi",
+                    name: { zh: "JUMP SHOP 心齋橋店（9F）", en: "JUMP SHOP Shinsaibashi (9F)" },
+                    meta: { zh: "10:00–20:00 · 週刊少年 JUMP 官方旗艦店（海賊王、咒術、排球少年等）", en: "10:00–20:00 · Official Shonen Jump merch store" },
+                    mapQuery: "JUMP SHOP 心斎橋店 大丸心斎橋店"
+                  },
+                  {
+                    id: "pokemon_dx",
+                    name: { zh: "寶可夢中心大阪 DX（9F）", en: "Pokemon Center Osaka DX (9F)" },
+                    meta: { zh: "10:00–20:00 · 關西大型寶可夢旗艦店，旁有寶可夢咖啡廳", en: "10:00–20:00 · Large Pokemon flagship next to Pokemon Cafe" },
+                    mapQuery: "ポケモンセンターオーサカDX 大丸心斎橋店"
+                  },
+                  {
+                    id: "kirby_daimaru",
+                    name: { zh: "9F 角色周邊區（星之卡比等）", en: "9F Character Goods Area (Kirby & more)" },
+                    meta: { zh: "10:00–20:00 · 同層 9F 集結動漫與角色專櫃，滿 ¥5,000 可退稅", en: "10:00–20:00 · Same 9F character zone · Tax-free ¥5,000+" },
+                    mapQuery: "大丸心斎橋店 本館"
+                  }
+                ]
+              }
+            ]
+          },
+          tip: { zh: "大丸本館與隔壁「心齋橋 PARCO」有室內連通道直接相通，完全免吹風！", en: "Directly connected indoors to neighboring Shinsaibashi PARCO!" },
+          mapQuery: "大丸心斎橋店 本館"
+        },
+        {
+          time: "15:55 – 17:05",
           coords: [34.6716, 135.5015],
           transitBefore: {
-            time: "15:30 – 15:35",
-            steps: [{ mode: "walk", zh: "🚶 步行 3–4 分（心齋橋筋）", en: "🚶 Walk 3–4m (Shinsaibashi-suji)" }]
+            time: "15:50 – 15:55",
+            steps: [{ mode: "walk", zh: "🚶 往南步行 3 分（心齋橋筋）", en: "🚶 Walk 3m south (Shinsaibashi-suji)" }]
           },
           name: { zh: "心齋橋筋商店街", en: "Shinsaibashi-suji" },
           jpName: "心斎橋筋商店街・クリスタ長堀",
