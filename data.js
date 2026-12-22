@@ -271,7 +271,7 @@ window.TRIP_DATA = {
               { mode: "walk", zh: "🚶 步行 6 分", en: "🚶 Walk 6m" }
             ]
           },
-          name: { zh: "メゾン岸里放行李・稍作休息", en: "Drop Bags at Maison Kishinosato" },
+          name: { zh: "メゾン岸里放行李", en: "Drop Bags at Maison Kishinosato" },
           jpName: "メゾン岸里（大阪市西成区岸里2丁目5-1）",
           hoursLabel: { zh: "入住時間", en: "Check-in Time" },
           hours: { zh: "16:00 起（以訂房確認信為準，抵達可先確認行李寄放）", en: "From 16:00 (confirm exact time & bag drop on booking email)" },
@@ -288,7 +288,7 @@ window.TRIP_DATA = {
           jpName: "イズミヤ天下茶屋店 / スーパー玉出 岸里店 等",
           checklist: {
             key: "day1_supermarket",
-            title: { zh: "超市採買清單（可現場打勾＆新增）", en: "Supermarket Checklist (Tap to check / add)" },
+            title: { zh: "超市採買清單", en: "Supermarket Checklist" },
             addPlaceholder: { zh: "新增想買的品項（例如：咖啡、布丁）...", en: "Add item (e.g. coffee, pudding)..." },
             items: [
               { id: "water", zh: "大瓶飲用水 / 無糖茶（放飯店喝）", en: "Large water bottles / unsweetened tea" },
@@ -325,10 +325,10 @@ window.TRIP_DATA = {
           },
           spotList: {
             key: "day1_nambawalk_spots",
-            title: { zh: "難波地下街推薦店家＆設施清單（可打勾＆各開地圖）", en: "Namba Walk Shops, Cafes & Dining (Tap to check / open map)" },
+            title: { zh: "難波地下街清單", en: "Namba Walk List" },
             groups: [
               {
-                heading: { zh: "🛍️ 生活雜貨・百元店", en: "🛍️ Lifestyle & ¥100 Shops" },
+                heading: { zh: "🛍️ 雜貨", en: "🛍️ Lifestyle" },
                 items: [
                   {
                     id: "3coins_nambawalk",
@@ -351,7 +351,7 @@ window.TRIP_DATA = {
                 ]
               },
               {
-                heading: { zh: "💊 藥妝・美妝採買", en: "💊 Drugstores & Cosmetics" },
+                heading: { zh: "💊 藥妝", en: "💊 Drugstores" },
                 items: [
                   {
                     id: "sundrug_nambawalk",
@@ -368,7 +368,7 @@ window.TRIP_DATA = {
                 ]
               },
               {
-                heading: { zh: "☕ 咖啡・甜點休憩", en: "☕ Cafes & Sweet Breaks" },
+                heading: { zh: "☕ 咖啡甜點", en: "☕ Cafes & Sweets" },
                 items: [
                   {
                     id: "saintmarc_nambawalk",
@@ -391,7 +391,7 @@ window.TRIP_DATA = {
                 ]
               },
               {
-                heading: { zh: "🍽️ 餐廳・小吃＆休息點", en: "🍽️ Dining & Landmark" },
+                heading: { zh: "🍽️ 餐廳", en: "🍽️ Dining" },
                 items: [
                   {
                     id: "sashisu_nambawalk",
@@ -430,45 +430,16 @@ window.TRIP_DATA = {
             time: "18:25 – 18:30",
             steps: [{ mode: "walk", zh: "🚶 步行 4 分", en: "🚶 Walk 4m" }]
           },
-          name: { zh: "道頓堀（夜景＆美食）", en: "Dotonbori (Night View & Dining)" },
+          name: { zh: "道頓堀", en: "Dotonbori" },
           meal: "dinner",
           jpName: "道頓堀",
           hours: { zh: "全天開放（餐廳多至 22:00–24:00）", en: "Open 24h (Dining ~22:00–24:00)" },
           spotList: {
             key: "day1_dotonbori_dinner",
-            title: { zh: "道頓堀景點・晚餐・小吃・購物清單（可打勾＆各開地圖）", en: "Dotonbori Sights, Dinner, Snacks & Shopping (Tap to check / open map)" },
+            title: { zh: "道頓堀清單", en: "Dotonbori List" },
             groups: [
               {
-                heading: { zh: "📸 必拍景點・體驗", en: "📸 Must-See Sights & Experiences" },
-                items: [
-                  {
-                    id: "d1_glico_ebisubashi",
-                    name: { zh: "固力果跑跑人看板 ＆ 戎橋夜景", en: "Glico Running Man & Ebisubashi Bridge" },
-                    meta: { zh: "全天開放（傍晚點燈最美）· 大阪必拍地標，站戎橋合照最經典", en: "Open 24h · Iconic neon canal photo spot at dusk" },
-                    mapQuery: "道頓堀 グリコサイン 戎橋"
-                  },
-                  {
-                    id: "d1_hozenji",
-                    name: { zh: "法善寺橫丁 ＆ 水掛不動尊（古韻小巷）", en: "Hozenji Yokocho & Mizukake Fudo Shrine" },
-                    meta: { zh: "步行 2 分 · 喧鬧商圈旁的石板燈籠老巷，可向青苔不動明王潑水祈福", en: "2m walk · Quiet lantern-lit stone alley & moss-covered shrine" },
-                    mapQuery: "法善寺横丁 水掛不動尊 大阪"
-                  },
-                  {
-                    id: "d1_river_cruise",
-                    name: { zh: "道頓堀水上觀光船（Tombori River Cruise）", en: "Tombori River Cruise (20-min Boat Ride)" },
-                    meta: { zh: "11:00–21:00 · 唐吉訶德前搭船約 20 分（成人 ¥1,500），從運河看夜景", en: "11:00–21:00 · 20m canal cruise from Don Quijote pier (Adult ¥1,500)" },
-                    mapQuery: "とんぼりリバークルーズ 太左衛門橋船着場"
-                  },
-                  {
-                    id: "d1_ebisu_tower",
-                    name: { zh: "唐吉訶德 惠比壽塔摩天輪（橢圓形摩天輪）", en: "Don Quijote Ebisu Tower Ferris Wheel" },
-                    meta: { zh: "14:00–20:00 · 道頓堀運河邊超顯眼黃色橢圓摩天輪（成人 ¥1,000）", en: "14:00–20:00 · Iconic yellow oval Ferris wheel (Adult ¥1,000)" },
-                    mapQuery: "えびすタワー 道頓堀大観覧車"
-                  }
-                ]
-              },
-              {
-                heading: { zh: "🍜 晚餐參考店家", en: "🍜 Dinner Options" },
+                heading: { zh: "🍜 晚餐", en: "🍜 Dinner" },
                 items: [
                   {
                     id: "d1_kinryu",
@@ -503,7 +474,7 @@ window.TRIP_DATA = {
                 ]
               },
               {
-                heading: { zh: "🐙 必吃小吃・人氣甜點", en: "🐙 Street Snacks & Famous Sweets" },
+                heading: { zh: "🐙 小吃", en: "🐙 Snacks" },
                 items: [
                   {
                     id: "d1_takoyaki",
@@ -526,7 +497,7 @@ window.TRIP_DATA = {
                 ]
               },
               {
-                heading: { zh: "🛍️ 藥妝・伴手禮・24H 血拼", en: "🛍️ Drugstores, Souvenirs & 24H Shopping" },
+                heading: { zh: "🛍️ 購物", en: "🛍️ Shopping" },
                 items: [
                   {
                     id: "d1_donki_dotonbori",
@@ -584,7 +555,7 @@ window.TRIP_DATA = {
               { mode: "walk", zh: "🚶 滿壽美口步行 5 分", en: "🚶 Walk 5m" }
             ]
           },
-          name: { zh: "大阪日清杯麵博物館（合味道紀念館 大阪池田）", en: "Cup Noodles Museum Osaka Ikeda" },
+          name: { zh: "大阪日清杯麵博物館", en: "Cup Noodles Museum Osaka Ikeda" },
           jpName: "カップヌードルミュージアム 大阪池田",
           hours: { zh: "09:30 – 16:30（1/12–15 設備休館）", en: "09:30 – 16:30 (Closed Jan 12–15)" },
           ticket: {
@@ -608,7 +579,7 @@ window.TRIP_DATA = {
               { mode: "walk", zh: "🚶 步行 6 分（往中崎西）", en: "🚶 Walk 6m" }
             ]
           },
-          name: { zh: "薩利亞 Saizeriya（梅田中心大廈店）", en: "Saizeriya (Umeda Center Bldg)" },
+          name: { zh: "薩利亞（梅田中心大廈店）", en: "Saizeriya (Umeda Center Bldg)" },
           meal: "lunch",
           jpName: "サイゼリヤ 梅田センタービル店（北区中崎西2-4-12 B1F）",
           hours: { zh: "10:00 – 23:00", en: "10:00 – 23:00" },
@@ -639,7 +610,7 @@ window.TRIP_DATA = {
           jpName: "梅田・茶屋町・中崎町エリア",
           spotList: {
             key: "day2_umeda_spots",
-            title: { zh: "梅田必去店家清單（可現場打勾＆各開地圖）", en: "Umeda Must-Visit List (Tap to check / open map)" },
+            title: { zh: "梅田商圈清單", en: "Umeda List" },
             groups: [
               {
                 heading: { zh: "🛍️ 商店", en: "🛍️ Shops" },
@@ -671,7 +642,7 @@ window.TRIP_DATA = {
                 ]
               },
               {
-                heading: { zh: "🍽️ 餐廳・美食", en: "🍽️ Food & Dining" },
+                heading: { zh: "🍽️ 餐廳", en: "🍽️ Dining" },
                 items: [
                   {
                     id: "gorichan",
@@ -748,7 +719,7 @@ window.TRIP_DATA = {
               { mode: "walk", zh: "🚶 步行 5 分", en: "🚶 Walk 5m" }
             ]
           },
-          name: { zh: "伏見稻荷大社（千本鳥居）", en: "Fushimi Inari Taisha (Thousand Torii Gates)" },
+          name: { zh: "伏見稻荷大社", en: "Fushimi Inari Taisha" },
           jpName: "伏見稲荷大社",
           hours: { zh: "全天開放（社務所約 08:30–16:30・免費參拜）", en: "Open 24h (Free entry)" },
           desc: {
@@ -757,10 +728,10 @@ window.TRIP_DATA = {
           },
           spotList: {
             key: "day3_fushimi_snacks",
-            title: { zh: "伏見稻荷小吃清單（立食吃完再走）", en: "Fushimi Inari Snacks (Eat by stall)" },
+            title: { zh: "伏見稻荷小吃", en: "Fushimi Inari Snacks" },
             groups: [
               {
-                heading: { zh: "🍢 表參道隨買隨吃小吃", en: "🍢 Approach Street Snacks" },
+                heading: { zh: "🍢 小吃", en: "🍢 Snacks" },
                 items: [
                   {
                     id: "fushimi_nezameya",
@@ -797,7 +768,7 @@ window.TRIP_DATA = {
               { mode: "walk", zh: "🚶 步行約 20 分上坡（或搭計程車 6 分約 ¥1,000 直達門口）", en: "🚶 Walk ~20m uphill (or 6m taxi ~¥1,000 to gate)" }
             ]
           },
-          name: { zh: "清水寺（世界遺產・清水舞台）", en: "Kiyomizu-dera Temple" },
+          name: { zh: "清水寺", en: "Kiyomizu-dera Temple" },
           jpName: "清水寺",
           hours: { zh: "06:00 – 18:00", en: "06:00 – 18:00" },
           ticket: {
@@ -817,7 +788,7 @@ window.TRIP_DATA = {
             time: "14:15 – 14:20",
             steps: [{ mode: "walk", zh: "🚶 出寺門順路下坡步行 4 分", en: "🚶 Walk 4m downhill from temple gate" }]
           },
-          name: { zh: "三年坂・二年坂・八坂之塔（京都老街散步）", en: "Sannenzaka, Ninenzaka & Yasaka Pagoda" },
+          name: { zh: "三年坂・二年坂・八坂之塔", en: "Sannenzaka, Ninenzaka & Yasaka Pagoda" },
           jpName: "産寧坂・二年坂・法観寺 八坂の塔",
           hours: { zh: "全天開放（沿街店家多至 17:30–18:00）", en: "Open 24h (Shops ~17:30–18:00)" },
           desc: {
@@ -826,10 +797,10 @@ window.TRIP_DATA = {
           },
           spotList: {
             key: "day3_higashiyama_snacks",
-            title: { zh: "清水坂・三年坂小吃清單（立食吃完再走）", en: "Kiyomizu & Sannenzaka Snacks (Eat by stall)" },
+            title: { zh: "清水坂・三年坂小吃", en: "Kiyomizu & Sannenzaka Snacks" },
             groups: [
               {
-                heading: { zh: "🍢 沿路隨買隨吃小吃", en: "🍢 Street Snacks Along the Slope" },
+                heading: { zh: "🍢 小吃", en: "🍢 Snacks" },
                 items: [
                   {
                     id: "kiyomizu_yubacheese",
@@ -954,7 +925,7 @@ window.TRIP_DATA = {
               { mode: "walk", zh: "🚶 出站即達（步行 1 分）", en: "🚶 1m right outside station" }
             ]
           },
-          name: { zh: "神戶動物王國（全室內超近距離互動！）", en: "Kobe Animal Kingdom (Indoor Botanical Zoo)" },
+          name: { zh: "神戶動物王國", en: "Kobe Animal Kingdom" },
           jpName: "神戸どうぶつ王国",
           hours: { zh: "10:00 – 17:00（每週四公休）", en: "10:00 – 17:00 (Closed Thursdays)" },
           ticket: {
@@ -978,7 +949,7 @@ window.TRIP_DATA = {
               { mode: "metro", zh: "🚇 轉車或步行 15 分至神戶港美利堅公園／三宮商圈", en: "🚇 Short ride to Kobe Harborland / Sannomiya" }
             ]
           },
-          name: { zh: "神戶港夜景 ＆ 三宮商店街小吃", en: "Kobe Harborland Sunset & Sannomiya Street Snacks" },
+          name: { zh: "神戶港 ＆ 三宮商店街", en: "Kobe Harborland & Sannomiya" },
           meal: "dinner",
           jpName: "神戸ハーバーランド umie・メリケンパーク・三宮センター街",
           hours: { zh: "商場 10:00 – 21:00", en: "Malls 10:00 – 21:00" },
@@ -988,10 +959,10 @@ window.TRIP_DATA = {
           },
           spotList: {
             key: "day4_kobe_sweets",
-            title: { zh: "神戶小吃＆必買甜點清單（可現場打勾＆各開地圖）", en: "Kobe Street Snacks & Sweets (Tap to check / open map)" },
+            title: { zh: "神戶小吃＆甜點清單", en: "Kobe Snacks & Sweets" },
             groups: [
               {
-                heading: { zh: "🍢 三宮・元町・南京町小吃", en: "🍢 Sannomiya, Motomachi & Nankinmachi Snacks" },
+                heading: { zh: "🍢 小吃", en: "🍢 Snacks" },
                 items: [
                   {
                     id: "kobe_newmunchen",
@@ -1026,7 +997,7 @@ window.TRIP_DATA = {
                 ]
               },
               {
-                heading: { zh: "🍰 神戶必買甜點・伴手禮", en: "🍰 Kobe Famous Sweets" },
+                heading: { zh: "🍰 甜點", en: "🍰 Sweets" },
                 items: [
                   {
                     id: "kobe_frantz_pudding",
@@ -1077,7 +1048,7 @@ window.TRIP_DATA = {
               { mode: "walk", zh: "🚶 步行 6 分", en: "🚶 Walk 6m" }
             ]
           },
-          name: { zh: "難波八阪神社（巨型獅子頭）", en: "Namba Yasaka Shrine" },
+          name: { zh: "難波八阪神社", en: "Namba Yasaka Shrine" },
           jpName: "難波八阪神社",
           hours: { zh: "06:30 – 17:00", en: "06:30 – 17:00" },
           desc: {
@@ -1093,7 +1064,7 @@ window.TRIP_DATA = {
             time: "10:50 – 11:00",
             steps: [{ mode: "walk", zh: "🚶 往東直行步行 7 分", en: "🚶 Walk 7m east" }]
           },
-          name: { zh: "Namba Parks 購物中心", en: "Namba Parks Shopping Mall" },
+          name: { zh: "Namba Parks", en: "Namba Parks" },
           jpName: "なんばパークス",
           hours: { zh: "商場 11:00–21:00（餐廳多至 22:00）", en: "Mall 11:00–21:00 (Dining ~22:00)" },
           desc: {
@@ -1102,7 +1073,7 @@ window.TRIP_DATA = {
           },
           spotList: {
             key: "day5_nambaparks_spots",
-            title: { zh: "相連商場順逛清單（難波 CITY／丸井）", en: "Connected Mall Shops (Namba CITY / Marui)" },
+            title: { zh: "相連商場清單", en: "Connected Mall Shops" },
             groups: [
               {
                 heading: { zh: "🛍️ 商店", en: "🛍️ Shops" },
@@ -1132,7 +1103,7 @@ window.TRIP_DATA = {
             time: "12:30 – 12:35",
             steps: [{ mode: "walk", zh: "🚶 往東步行 5–6 分至なんさん通り", en: "🚶 Walk 5–6m east to Nansan-dori" }]
           },
-          name: { zh: "松のや Matsunoya（なんさん通り店）", en: "Matsunoya (Nansan-dori)" },
+          name: { zh: "松のや（なんさん通り店）", en: "Matsunoya (Nansan-dori)" },
           meal: "lunch",
           jpName: "松のや なんさん通り店（大阪市中央区難波千日前8-12 1F）",
           hours: { zh: "24 小時營業（全年無休）", en: "Open 24 Hours (Daily)" },
@@ -1157,7 +1128,7 @@ window.TRIP_DATA = {
           jpName: "日本橋でんでんタウン",
           spotList: {
             key: "day5_dendentown_spots",
-            title: { zh: "日本橋必逛店家＆餐廳清單（可現場打勾＆各開地圖）", en: "Den Den Town Shops & Dining (Tap to check / open map)" },
+            title: { zh: "日本橋動漫街清單", en: "Den Den Town List" },
             groups: [
               {
                 heading: { zh: "🛍️ 商店", en: "🛍️ Shops" },
@@ -1195,7 +1166,7 @@ window.TRIP_DATA = {
                 ]
               },
               {
-                heading: { zh: "🍽️ 餐廳・美食", en: "🍽️ Food & Dining" },
+                heading: { zh: "🍽️ 餐廳", en: "🍽️ Dining" },
                 items: [
                   {
                     id: "tachizushi",
@@ -1341,7 +1312,7 @@ window.TRIP_DATA = {
               { mode: "walk", zh: "🚶 步行 3 分（本町站 3 號出口）", en: "🚶 Walk 3m (Hommachi Exit 3)" }
             ]
           },
-          name: { zh: "名代 宇奈とと 本町店（炭烤鰻魚飯三吃）", en: "Nadai Unatoto Hommachi (Charcoal Unagi Hitsumabushi)" },
+          name: { zh: "名代 宇奈とと 本町店", en: "Nadai Unatoto Hommachi" },
           meal: "dinner",
           jpName: "名代 宇奈とと 本町店（大阪市中央区安土町3-4-2）",
           hours: { zh: "平日 11:00 – 23:00（全天無午休）", en: "Weekdays 11:00 – 23:00 (No afternoon break)" },
@@ -1400,7 +1371,7 @@ window.TRIP_DATA = {
               { mode: "walk", zh: "🚶 步行 5 分（往心齋橋北・御堂筋）", en: "🚶 Walk 5m to Midosuji / Minamisenba" }
             ]
           },
-          name: { zh: "Seiko Boutique Osaka Shinsaibashi（精工大阪心齋橋旗艦店）", en: "Seiko Boutique Osaka Shinsaibashi" },
+          name: { zh: "Seiko Boutique 大阪心齋橋", en: "Seiko Boutique Osaka Shinsaibashi" },
           jpName: "セイコーブティック 大阪心斎橋（中央区南船場4-3-11 大阪豊田ビル 1F）",
           hours: { zh: "11:00 – 19:00（不定休）", en: "11:00 – 19:00 (Irregular holidays)" },
           desc: {
@@ -1417,7 +1388,7 @@ window.TRIP_DATA = {
             time: "11:45 – 11:50",
             steps: [{ mode: "walk", zh: "🚶 過御堂筋步行 2 分（Seiko 斜對面）", en: "🚶 Cross Midosuji, walk 2m (across from Seiko)" }]
           },
-          name: { zh: "CoCo壹番屋（中央区南船場三丁目店）", en: "CoCo Ichibanya (Minamisenba 3-chome)" },
+          name: { zh: "CoCo壹番屋（南船場三丁目店）", en: "CoCo Ichibanya (Minamisenba)" },
           meal: "lunch",
           jpName: "カレーハウスCoCo壱番屋 中央区南船場三丁目店（中央区南船場3-11-26 1F）",
           hours: { zh: "11:00 – 22:00（L.O. 22:00）", en: "11:00 – 22:00 (L.O. 22:00)" },
@@ -1449,10 +1420,10 @@ window.TRIP_DATA = {
           hours: { zh: "10:00 – 20:00（餐廳多至 21:00–22:00）", en: "10:00 – 20:00 (Dining ~21:00–22:00)" },
           spotList: {
             key: "day7_parco_spots",
-            title: { zh: "心齋橋 PARCO 必逛＆餐廳清單", en: "Shinsaibashi PARCO Shops & Dining" },
+            title: { zh: "心齋橋 PARCO 清單", en: "Shinsaibashi PARCO List" },
             groups: [
               {
-                heading: { zh: "🛍️ 商店（6F 動漫 IP 樓層）", en: "🛍️ Shops (6F Pop Culture)" },
+                heading: { zh: "🛍️ 商店", en: "🛍️ Shops" },
                 items: [
                   {
                     id: "chiikawa_parco",
@@ -1481,7 +1452,7 @@ window.TRIP_DATA = {
                 ]
               },
               {
-                heading: { zh: "🍽️ 餐廳・美食", en: "🍽️ Food & Dining" },
+                heading: { zh: "🍽️ 餐廳", en: "🍽️ Dining" },
                 items: [
                   {
                     id: "parco_neon_dining",
@@ -1507,7 +1478,7 @@ window.TRIP_DATA = {
           hours: { zh: "10:00 – 20:00（無休）", en: "10:00 – 20:00 (Daily)" },
           spotList: {
             key: "day7_daimaru_spots",
-            title: { zh: "大丸心齋橋必逛清單（本館 9F）", en: "Daimaru Shinsaibashi Must-Visits (9F)" },
+            title: { zh: "大丸心齋橋清單", en: "Daimaru Shinsaibashi List" },
             groups: [
               {
                 heading: { zh: "🛍️ 商店", en: "🛍️ Shops" },
@@ -1548,7 +1519,7 @@ window.TRIP_DATA = {
           jpName: "心斎橋筋商店街・クリスタ長堀",
           spotList: {
             key: "day7_shinsaibashi_spots",
-            title: { zh: "心齋橋必逛商店清單（可現場打勾＆各開地圖）", en: "Shinsaibashi Shopping List (Tap to check / open map)" },
+            title: { zh: "心齋橋筋清單", en: "Shinsaibashi-suji List" },
             groups: [
               {
                 heading: { zh: "🛍️ 商店", en: "🛍️ Shops" },
@@ -1595,7 +1566,7 @@ window.TRIP_DATA = {
               { mode: "walk", zh: "🚶 站內步行 3 分至阿倍野 HARUKAS 16F 入口", en: "🚶 Walk 3m to Abeno Harukas 16F entrance" }
             ]
           },
-          name: { zh: "阿倍野 HARUKAS 300 展望台（大阪百萬夜景！）", en: "Abeno Harukas 300 Observatory (Osaka Night View!)" },
+          name: { zh: "阿倍野 HARUKAS 300 展望台", en: "Abeno Harukas 300 Observatory" },
           jpName: "あべのハルカス300（展望台 60F）",
           hours: { zh: "09:00 – 22:00（最後入場 21:30・全年無休）", en: "09:00 – 22:00 (Last entry 21:30 · Daily)" },
           ticket: {
@@ -1625,7 +1596,7 @@ window.TRIP_DATA = {
           },
           spotList: {
             key: "day7_abeno_qsmall_spots",
-            title: { zh: "阿倍野 Q's Mall 必逛商店清單", en: "Abeno Q's Mall Shops" },
+            title: { zh: "阿倍野 Q's Mall 清單", en: "Abeno Q's Mall List" },
             groups: [
               {
                 heading: { zh: "🛍️ 商店", en: "🛍️ Shops" },
@@ -1703,7 +1674,7 @@ window.TRIP_DATA = {
               { mode: "walk", zh: "🚶 步行 6 分", en: "🚶 Walk 6m" }
             ]
           },
-          name: { zh: "臨空城 Outlet（Rinku Premium Outlets）", en: "Rinku Premium Outlets" },
+          name: { zh: "臨空城 Outlet", en: "Rinku Premium Outlets" },
           jpName: "りんくうプレミアム・アウトレット",
           hours: { zh: "10:00 – 20:00", en: "10:00 – 20:00" },
           desc: {
@@ -1720,7 +1691,7 @@ window.TRIP_DATA = {
             time: "15:25 – 15:30",
             steps: [{ mode: "walk", zh: "🚶 步行 5 分", en: "🚶 Walk 5m" }]
           },
-          name: { zh: "臨空公園 ＆ 大理石海灘（日本夕陽百選）", en: "Rinku Park & Marble Beach (Sunset Spot)" },
+          name: { zh: "臨空公園 ＆ 大理石海灘", en: "Rinku Park & Marble Beach" },
           jpName: "りんくう公園・マーブルビーチ",
           hours: { zh: "全天開放（日落約 17:05）", en: "Open 24h (Sunset ~17:05)" },
           desc: {
@@ -1740,7 +1711,7 @@ window.TRIP_DATA = {
               { mode: "walk", zh: "🚶 步行 6 分回飯店", en: "🚶 Walk 6m to hotel" }
             ]
           },
-          name: { zh: "岸里超市／超商大餐 ＆ 打包行李", en: "Final Konbini/Supermarket Feast & Pack Luggage" },
+          name: { zh: "岸里周邊超市／超商", en: "Kishinosato Supermarket / Konbini" },
           meal: "dinner",
           jpName: "天下茶屋 / 岸里周邊",
           hours: { zh: "Izumiya 09:00–24:00｜超商 24H", en: "Izumiya 09:00–24:00 | Konbini 24H" },
@@ -1777,7 +1748,7 @@ window.TRIP_DATA = {
               { mode: "walk", zh: "🚶 過空橋步行 4 分至第一航廈", en: "🚶 Walk 4m to Terminal 1" }
             ]
           },
-          name: { zh: "關西機場報到・免稅店採買・11:30 起飛返台", en: "KIX Check-in · Duty-Free · 11:30 AM Takeoff" },
+          name: { zh: "關西機場出境返台", en: "KIX Departure" },
           jpName: "関西国際空港 第1ターミナル",
           hoursLabel: { zh: "起飛時間", en: "Departure Time" },
           hours: { zh: "11:30 AM 起飛（建議 08:40 抵達機場）", en: "11:30 AM Takeoff (Target 08:40 AM arrival)" },

@@ -1188,8 +1188,8 @@
     if (hideEatenBtn) {
       hideEatenBtn.classList.toggle("active", state.hideEaten);
       hideEatenBtn.textContent = state.hideEaten
-        ? (state.lang === "zh" ? `👁️ 顯示全部（已吃 ${modeEatenCount}）` : `👁️ Show All (${modeEatenCount} tried)`)
-        : (state.lang === "zh" ? `🙈 隱藏已吃（${modeEatenCount}）` : `🙈 Hide Tried (${modeEatenCount})`);
+        ? (state.lang === "zh" ? `顯示全部（已吃 ${modeEatenCount}）` : `Show All (${modeEatenCount} tried)`)
+        : (state.lang === "zh" ? `隱藏已吃（${modeEatenCount}）` : `Hide Tried (${modeEatenCount})`);
     }
 
     const filtered = allItems.filter((item) => {
@@ -1556,8 +1556,8 @@
     if (hideBtn) {
       hideBtn.classList.toggle("active", state.hideDoneChecklist);
       hideBtn.textContent = state.hideDoneChecklist
-        ? (state.lang === "zh" ? "👁️ 顯示全部" : "👁️ Show All")
-        : (state.lang === "zh" ? "🙈 隱藏已完成" : "🙈 Hide Done");
+        ? (state.lang === "zh" ? "顯示全部" : "Show All")
+        : (state.lang === "zh" ? "隱藏已完成" : "Hide Done");
     }
 
     const visibleItems = state.hideDoneChecklist
