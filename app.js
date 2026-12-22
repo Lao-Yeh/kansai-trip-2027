@@ -70,6 +70,8 @@
     activeShopMode: "konbini",
     activeStore: "All",
     activeCategory: "all",
+    hideEaten: false,
+    hideDoneChecklist: false,
     activeMapFilter: "all",
     fxDirection: "JPY_TO_TWD",
     fxRate: 0.205,
@@ -80,7 +82,8 @@
     checklistItems: loadChecklistItems(),
     stopChecklists: JSON.parse(localStorage.getItem("kansai2027_stop_checklists") || "{}"),
     notes: JSON.parse(localStorage.getItem("kansai2027_notes") || "[]"),
-    customKonbini: JSON.parse(localStorage.getItem("kansai2027_custom_konbini") || "[]")
+    customKonbini: JSON.parse(localStorage.getItem("kansai2027_custom_konbini") || "[]"),
+    eatenItems: JSON.parse(localStorage.getItem("kansai2027_eaten_items") || "[]")
   };
 
   const leafletMaps = {};
@@ -109,6 +112,7 @@
     localStorage.setItem("kansai2027_stop_checklists", JSON.stringify(state.stopChecklists));
     localStorage.setItem("kansai2027_notes", JSON.stringify(state.notes));
     localStorage.setItem("kansai2027_custom_konbini", JSON.stringify(state.customKonbini));
+    localStorage.setItem("kansai2027_eaten_items", JSON.stringify(state.eatenItems || []));
     if (!opts.skipCloud && !opts.langOnly && syncRuntime.dbRef) {
       scheduleCloudPush();
     }
@@ -533,11 +537,25 @@
     }
   }
 
+  function isEatenItem(itemId) {
+    return Array.isArray(state.eatenItems) && state.eatenItems.includes(itemId);
+  }
+
+  function toggleEatenItem(itemId) {
+    const set = new Set(state.eatenItems || []);
+    if (set.has(itemId)) set.delete(itemId);
+    else set.add(itemId);
+    state.eatenItems = Array.from(set);
+    saveState();
+    renderKonbini();
+  }
+
   function openKonbiniModal(itemId) {
     const t = DATA.meta[state.lang];
     const item = getAllKonbiniItems().find((k) => k.id === itemId);
     if (!item) return;
 
+    const eaten = isEatenItem(item.id);
     const storeLabel = item.store === "All"
       ? (state.lang === "zh" ? "三大超商皆有" : "7-Eleven / FamilyMart / Lawson")
       : item.store === "Supermarket"
@@ -550,6 +568,12 @@
     const imgHtml = item.image
       ? `<img class="modal-img" src="${escapeHtml(item.image)}" alt="${escapeHtml(itemName)}" referrerpolicy="no-referrer" />`
       : "";
+
+    const eatenBtnLabel = eaten
+      ? (state.lang === "zh" ? "✓ 已吃過（點擊取消標記）" : "✓ Marked as Tried (Tap to undo)")
+      : (state.lang === "zh" ? "🍴 標記為已吃過" : "🍴 Mark as Tried");
+
+    const eatenBtn = `<button type="button" class="btn-eaten-modal modal-footer-btn ${eaten ? "is-eaten" : ""}" id="modal-toggle-eaten-btn">${escapeHtml(eatenBtnLabel)}</button>`;
 
     const officialBtn = item.officialUrl
       ? `<a class="btn-primary modal-footer-btn" href="${escapeHtml(item.officialUrl)}" target="_blank" rel="noopener noreferrer">
@@ -567,13 +591,20 @@
       <h3 class="modal-title">${escapeHtml(itemName)}</h3>
       <div class="modal-jp">${escapeHtml(item.jpName || "")} ${item.jpName ? "· " : ""}${escapeHtml(itemTag)}</div>
       ${itemDesc ? `<p class="modal-desc">${escapeHtml(itemDesc)}</p>` : ""}
+      ${eatenBtn}
       ${officialBtn}
       ${deleteBtn}
     `);
 
+    $("modal-toggle-eaten-btn").addEventListener("click", () => {
+      toggleEatenItem(item.id);
+      openKonbiniModal(item.id);
+    });
+
     if (item.isCustom) {
       $("delete-custom-konbini-btn").addEventListener("click", () => {
         state.customKonbini = state.customKonbini.filter((k) => k.id !== item.id);
+        state.eatenItems = (state.eatenItems || []).filter((id) => id !== item.id);
         saveState();
         closeModal();
         renderKonbini();
@@ -1151,6 +1182,16 @@
 
     $("store-filters").style.display = isSuper ? "none" : "flex";
 
+    const modeItems = allItems.filter((item) => (isSuper ? item.store === "Supermarket" : item.store !== "Supermarket"));
+    const modeEatenCount = modeItems.filter((item) => isEatenItem(item.id)).length;
+    const hideEatenBtn = $("toggle-hide-eaten-btn");
+    if (hideEatenBtn) {
+      hideEatenBtn.classList.toggle("active", state.hideEaten);
+      hideEatenBtn.textContent = state.hideEaten
+        ? (state.lang === "zh" ? `👁️ 顯示全部（已吃 ${modeEatenCount}）` : `👁️ Show All (${modeEatenCount} tried)`)
+        : (state.lang === "zh" ? `🙈 隱藏已吃（${modeEatenCount}）` : `🙈 Hide Tried (${modeEatenCount})`);
+    }
+
     const filtered = allItems.filter((item) => {
       if (isSuper) {
         if (item.store !== "Supermarket") return false;
@@ -1159,21 +1200,23 @@
         const matchStore = state.activeStore === "All" || item.store === state.activeStore || item.store === "All";
         if (!matchStore) return false;
       }
+      if (state.hideEaten && isEatenItem(item.id)) return false;
       const matchCat = state.activeCategory === "all" || item.category === state.activeCategory;
       return matchCat;
     });
 
     if (filtered.length === 0) {
       $("konbini-container").innerHTML = `<div class="empty-state" style="grid-column:1/-1;">${
-        state.lang === "zh"
-          ? "此分類暫無商品，可以點右上角「＋ 新增商品」自己加入！"
-          : "No items in this category yet—click '+ Add Item' above to add your own!"
+        state.hideEaten && modeEatenCount > 0
+          ? (state.lang === "zh" ? "🎉 這區商品都標記已吃過囉！點上方「顯示全部」即可再次瀏覽。" : "🎉 Everything here is marked as tried! Tap 'Show All' above to view again.")
+          : (state.lang === "zh" ? "此分類暫無商品，可以點右上角「＋ 新增商品」自己加入！" : "No items in this category yet—click '+ Add Item' above to add your own!")
       }</div>`;
       return;
     }
 
     $("konbini-container").innerHTML = filtered
       .map((item) => {
+        const eaten = isEatenItem(item.id);
         const storeLabel = item.store === "All"
           ? (state.lang === "zh" ? "三大超商" : "All Chains")
           : item.store === "Supermarket"
@@ -1184,12 +1227,16 @@
         const imgInner = item.image
           ? `<img src="${escapeHtml(item.image)}" alt="${escapeHtml(itemName)}" loading="lazy" referrerpolicy="no-referrer" />`
           : `<span class="konbini-placeholder">🏪</span>`;
+        const eatenPillText = eaten
+          ? (state.lang === "zh" ? "✓ 已吃" : "✓ Tried")
+          : (state.lang === "zh" ? "○ 已吃" : "○ Tried");
 
         return `
-          <article class="konbini-card" data-konbini-id="${escapeHtml(item.id)}" role="button" tabindex="0">
+          <article class="konbini-card ${eaten ? "is-eaten" : ""}" data-konbini-id="${escapeHtml(item.id)}" role="button" tabindex="0">
             <div class="konbini-img-wrap">
               ${imgInner}
               <span class="store-pill ${storeClass(item.store)}">${escapeHtml(storeLabel)}</span>
+              <button type="button" class="eaten-toggle-btn ${eaten ? "is-eaten" : ""}" data-eaten-id="${escapeHtml(item.id)}" aria-pressed="${eaten}">${eatenPillText}</button>
             </div>
             <div class="konbini-body">
               <div class="konbini-top">
@@ -1203,6 +1250,13 @@
         `;
       })
       .join("");
+
+    $("konbini-container").querySelectorAll("[data-eaten-id]").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        toggleEatenItem(btn.dataset.eatenId);
+      });
+    });
 
     $("konbini-container").querySelectorAll(".konbini-card").forEach((card) => {
       const open = () => openKonbiniModal(card.dataset.konbiniId);
@@ -1497,11 +1551,31 @@
   function renderChecklist() {
     const t = DATA.meta[state.lang];
     const list = $("checklist-container");
-    let doneCount = 0;
+    const doneCount = state.checklistItems.filter((item) => item.done).length;
+    const hideBtn = $("toggle-hide-done-btn");
+    if (hideBtn) {
+      hideBtn.classList.toggle("active", state.hideDoneChecklist);
+      hideBtn.textContent = state.hideDoneChecklist
+        ? (state.lang === "zh" ? "👁️ 顯示全部" : "👁️ Show All")
+        : (state.lang === "zh" ? "🙈 隱藏已完成" : "🙈 Hide Done");
+    }
 
-    list.innerHTML = state.checklistItems
+    const visibleItems = state.hideDoneChecklist
+      ? state.checklistItems.filter((item) => !item.done || state.editingCheckId === item.id)
+      : state.checklistItems;
+
+    if (visibleItems.length === 0 && state.checklistItems.length > 0) {
+      list.innerHTML = `<li class="empty-state">${
+        state.lang === "zh"
+          ? "🎉 全部行前待辦都已完成！點右上角「顯示全部」即可重新檢視。"
+          : "🎉 All pre-trip tasks completed! Tap 'Show All' to review."
+      }</li>`;
+      $("checklist-progress").textContent = `${doneCount} / ${state.checklistItems.length}`;
+      return;
+    }
+
+    list.innerHTML = visibleItems
       .map((item) => {
-        if (item.done) doneCount++;
         const labelText = item[state.lang] || item.zh || item.en || "";
 
         if (state.editingCheckId === item.id) {
@@ -1918,6 +1992,7 @@
         stopChecklists: state.stopChecklists || {},
         notes: state.notes || [],
         customKonbini: state.customKonbini || [],
+        eatenItems: state.eatenItems || [],
         updatedBy: CLIENT_ID,
         updatedAt: Date.now()
       })
@@ -1986,6 +2061,7 @@
     state.stopChecklists = normalizeStopChecklists(val.stopChecklists);
     state.notes = Array.isArray(val.notes) ? val.notes : [];
     state.customKonbini = Array.isArray(val.customKonbini) ? val.customKonbini : [];
+    state.eatenItems = Array.isArray(val.eatenItems) ? val.eatenItems : [];
     syncRuntime.lastSyncAt = val.updatedAt || Date.now();
 
     saveState({ skipCloud: !mergedNewDefaults });
@@ -2120,7 +2196,7 @@
       <div class="sync-status-box">
         <div class="sync-badge-inline">${escapeHtml(statusTextMap[syncRuntime.status] || statusTextMap.local)}</div>
         <div style="color:var(--ink-muted);font-size:0.8rem;">
-          ${zh ? `同步範圍：行前待辦、新增筆記、景點打勾清單、自訂超商／超市商品 ｜ 最近同步：${lastTimeStr}` : `Synced: Checklist, Notes, Spot Checklists & Custom Store Items | Last sync: ${lastTimeStr}`}
+          ${zh ? `同步範圍：行前待辦、新增筆記、景點打勾清單、超商已吃標記＆自訂商品 ｜ 最近同步：${lastTimeStr}` : `Synced: Checklist, Notes, Spot Checklists, Tried Items & Custom Store Items | Last sync: ${lastTimeStr}`}
         </div>
       </div>
 
@@ -2240,6 +2316,20 @@
     });
 
     $("open-add-konbini-btn").addEventListener("click", openAddKonbiniModal);
+
+    if ($("toggle-hide-eaten-btn")) {
+      $("toggle-hide-eaten-btn").addEventListener("click", () => {
+        state.hideEaten = !state.hideEaten;
+        renderKonbini();
+      });
+    }
+
+    if ($("toggle-hide-done-btn")) {
+      $("toggle-hide-done-btn").addEventListener("click", () => {
+        state.hideDoneChecklist = !state.hideDoneChecklist;
+        renderChecklist();
+      });
+    }
 
     $("modal-close").addEventListener("click", closeModal);
     $("detail-modal").addEventListener("click", (e) => {

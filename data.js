@@ -430,7 +430,7 @@ window.TRIP_DATA = {
             time: "18:25 – 18:30",
             steps: [{ mode: "walk", zh: "🚶 步行 4 分", en: "🚶 Walk 4m" }]
           },
-          name: { zh: "道頓堀（晚餐＆夜景）", en: "Dotonbori (Dinner & Night View)" },
+          name: { zh: "道頓堀（夜景＆美食）", en: "Dotonbori (Night View & Dining)" },
           meal: "dinner",
           jpName: "道頓堀",
           hours: { zh: "全天開放（餐廳多至 22:00–24:00）", en: "Open 24h (Dining ~22:00–24:00)" },
@@ -699,7 +699,7 @@ window.TRIP_DATA = {
             time: "17:45 – 17:50",
             steps: [{ mode: "walk", zh: "🚶 步行 4 分至梅田 EST FOODHALL", en: "🚶 Walk 4m to Umeda EST FOODHALL" }]
           },
-          name: { zh: "晚餐：蔥燒やまもと（梅田 EST 店）", en: "Dinner: Negiyaki Yamamoto (Umeda EST)" },
+          name: { zh: "蔥燒やまもと（梅田 EST 店）", en: "Negiyaki Yamamoto (Umeda EST)" },
           meal: "dinner",
           jpName: "ねぎ焼 やまもと 梅田エスト店（EST FOODHALL）",
           hours: { zh: "11:30 – 21:00（L.O. 21:00）", en: "11:30 – 21:00 (L.O. 21:00)" },
@@ -888,7 +888,7 @@ window.TRIP_DATA = {
               { mode: "walk", zh: "🚶 步行 6 分回飯店周邊", en: "🚶 Walk 6m back to hotel area" }
             ]
           },
-          name: { zh: "晚餐：岸里周邊超市／超商", en: "Dinner: Kishinosato Supermarket / Konbini" },
+          name: { zh: "岸里周邊超市／超商", en: "Kishinosato Supermarket / Konbini" },
           meal: "dinner",
           jpName: "イズミヤ天下茶屋店 / 玉出 / 超商",
           hours: { zh: "Izumiya 09:00–24:00｜超商 24H", en: "Izumiya 09:00–24:00 | Konbini 24H" },
@@ -909,7 +909,7 @@ window.TRIP_DATA = {
       id: 4,
       date: "01/10",
       weekday: { zh: "週日", en: "Sun" },
-      title: { zh: "⚓ 神戶日", en: "⚓ Kobe Day" },
+      title: { zh: "⚓ 神戶日：竹中大工道具館・動物王國・神戶港", en: "⚓ Kobe Day: Carpentry Museum · Animal Kingdom · Harborland" },
       area: { zh: "新神戶 → 港灣人工島 → 神戶港／三宮", en: "Shin-Kobe → Port Island → Kobe Harborland" },
       cityTag: { type: "kobe", zh: "神戶日", en: "Kobe Day" },
       badges: [],
@@ -978,7 +978,7 @@ window.TRIP_DATA = {
               { mode: "metro", zh: "🚇 轉車或步行 15 分至神戶港美利堅公園／三宮商圈", en: "🚇 Short ride to Kobe Harborland / Sannomiya" }
             ]
           },
-          name: { zh: "神戶港夜景 ＆ 三宮商店街小吃（晚餐）", en: "Kobe Harborland Sunset & Sannomiya Street Snacks (Dinner)" },
+          name: { zh: "神戶港夜景 ＆ 三宮商店街小吃", en: "Kobe Harborland Sunset & Sannomiya Street Snacks" },
           meal: "dinner",
           jpName: "神戸ハーバーランド umie・メリケンパーク・三宮センター街",
           hours: { zh: "商場 10:00 – 21:00", en: "Malls 10:00 – 21:00" },
@@ -1132,7 +1132,7 @@ window.TRIP_DATA = {
             time: "12:30 – 12:35",
             steps: [{ mode: "walk", zh: "🚶 往東步行 5–6 分至なんさん通り", en: "🚶 Walk 5–6m east to Nansan-dori" }]
           },
-          name: { zh: "午餐：松のや Matsunoya（なんさん通り店）", en: "Lunch: Matsunoya (Nansan-dori)" },
+          name: { zh: "松のや Matsunoya（なんさん通り店）", en: "Matsunoya (Nansan-dori)" },
           meal: "lunch",
           jpName: "松のや なんさん通り店（大阪市中央区難波千日前8-12 1F）",
           hours: { zh: "24 小時營業（全年無休）", en: "Open 24 Hours (Daily)" },
@@ -1255,7 +1255,7 @@ window.TRIP_DATA = {
             time: "18:45 – 18:50",
             steps: [{ mode: "walk", zh: "🚶 步行 2–3 分（就在通天閣旁）", en: "🚶 Walk 2–3m (right beside Tsutenkaku)" }]
           },
-          name: { zh: "晚餐：藏壽司 新世界通天閣店", en: "Dinner: Kura Sushi Shinsekai Tsutenkaku" },
+          name: { zh: "藏壽司 新世界通天閣店", en: "Kura Sushi Shinsekai Tsutenkaku" },
           meal: "dinner",
           jpName: "くら寿司 新世界通天閣店（浪速区恵美須東2-6-3 2F）",
           hours: { zh: "11:00 – 24:00（全年無休）", en: "11:00 – 24:00 (Daily)" },
@@ -1341,7 +1341,7 @@ window.TRIP_DATA = {
               { mode: "walk", zh: "🚶 步行 3 分（本町站 3 號出口）", en: "🚶 Walk 3m (Hommachi Exit 3)" }
             ]
           },
-          name: { zh: "晚餐：名代 宇奈とと 本町店（炭烤鰻魚飯三吃）", en: "Dinner: Nadai Unatoto Hommachi (Charcoal Unagi Hitsumabushi)" },
+          name: { zh: "名代 宇奈とと 本町店（炭烤鰻魚飯三吃）", en: "Nadai Unatoto Hommachi (Charcoal Unagi Hitsumabushi)" },
           meal: "dinner",
           jpName: "名代 宇奈とと 本町店（大阪市中央区安土町3-4-2）",
           hours: { zh: "平日 11:00 – 23:00（全天無午休）", en: "Weekdays 11:00 – 23:00 (No afternoon break)" },
@@ -1417,7 +1417,7 @@ window.TRIP_DATA = {
             time: "11:45 – 11:50",
             steps: [{ mode: "walk", zh: "🚶 過御堂筋步行 2 分（Seiko 斜對面）", en: "🚶 Cross Midosuji, walk 2m (across from Seiko)" }]
           },
-          name: { zh: "午餐：CoCo壹番屋（中央区南船場三丁目店）", en: "Lunch: CoCo Ichibanya (Minamisenba 3-chome)" },
+          name: { zh: "CoCo壹番屋（中央区南船場三丁目店）", en: "CoCo Ichibanya (Minamisenba 3-chome)" },
           meal: "lunch",
           jpName: "カレーハウスCoCo壱番屋 中央区南船場三丁目店（中央区南船場3-11-26 1F）",
           hours: { zh: "11:00 – 22:00（L.O. 22:00）", en: "11:00 – 22:00 (L.O. 22:00)" },
@@ -1665,7 +1665,7 @@ window.TRIP_DATA = {
               { mode: "walk", zh: "🚶 步行 6 分回飯店周邊（或天王寺搭計程車 7 分約 ¥1,000）", en: "🚶 Walk 6m back to hotel area (or 7m taxi ~¥1,000)" }
             ]
           },
-          name: { zh: "晚餐：岸里周邊超市／超商", en: "Dinner: Kishinosato Supermarket / Konbini" },
+          name: { zh: "岸里周邊超市／超商", en: "Kishinosato Supermarket / Konbini" },
           meal: "dinner",
           jpName: "イズミヤ天下茶屋店 / 玉出 / 超商",
           hours: { zh: "Izumiya 09:00–24:00｜超商 24H", en: "Izumiya 09:00–24:00 | Konbini 24H" },
@@ -1740,7 +1740,7 @@ window.TRIP_DATA = {
               { mode: "walk", zh: "🚶 步行 6 分回飯店", en: "🚶 Walk 6m to hotel" }
             ]
           },
-          name: { zh: "晚餐：岸里超市／超商大餐 ＆ 打包行李", en: "Dinner: Final Konbini/Supermarket Feast & Pack Luggage" },
+          name: { zh: "岸里超市／超商大餐 ＆ 打包行李", en: "Final Konbini/Supermarket Feast & Pack Luggage" },
           meal: "dinner",
           jpName: "天下茶屋 / 岸里周邊",
           hours: { zh: "Izumiya 09:00–24:00｜超商 24H", en: "Izumiya 09:00–24:00 | Konbini 24H" },
@@ -1779,10 +1779,21 @@ window.TRIP_DATA = {
           },
           name: { zh: "關西機場報到・免稅店採買・11:30 起飛返台", en: "KIX Check-in · Duty-Free · 11:30 AM Takeoff" },
           jpName: "関西国際空港 第1ターミナル",
-          hours: { zh: "11:30 AM 起飛", en: "11:30 AM Departure" },
-          desc: {
-            zh: "提前 2.5–3 小時報到最安心，過安檢後可在免稅店補買伴手禮，平安回家！（南海特急 Rapi:t 車程 32 分更舒適）",
-            en: "Plenty of buffer for check-in, security & duty-free snacks before takeoff! (Optional Rapi:t takes 32 min)."
+          hoursLabel: { zh: "起飛時間", en: "Departure Time" },
+          hours: { zh: "11:30 AM 起飛（建議 08:40 抵達機場）", en: "11:30 AM Takeoff (Target 08:40 AM arrival)" },
+          flowSteps: {
+            zh: [
+              "07:45 飯店退房，步行 6 分鐘前往「南海電鐵 天下茶屋站」",
+              "搭南海空港急行（38 分，免加價）或特急 Rapi:t（32 分）直達關西機場",
+              "08:40 抵達第一航廈（T1）辦理航空公司報到、托運行李並通過安檢出境",
+              "出境後逛免稅店補買伴手禮，11:30 準時登機起飛平安返台！"
+            ],
+            en: [
+              "07:45 AM: Check out & walk 6 min to Nankai Tengachaya Station",
+              "Ride Nankai Airport Express (38m, no surcharge) or Rapi:t (32m) directly to KIX",
+              "08:40 AM: Arrive at Terminal 1 (T1), check in bags & clear security/immigration",
+              "Browse duty-free shops for final souvenirs & board 11:30 AM flight home!"
+            ]
           },
           mapQuery: "関西国際空港"
         }
@@ -2622,22 +2633,23 @@ window.TRIP_DATA = {
         badgeType: "best",
         title: "ICOCA / Suica 交通卡（儲值刷卡）",
         price: "用多少扣多少",
-        summary: "移除名古屋＆奈良後，全程直接刷 ICOCA 最省錢、免被套票綁死！",
+        summary: "本趟行程集中於大阪、京都、神戶，全程直接刷 ICOCA 最省錢、免被周遊券綁死！",
         points: [
           "本趟最遠單日車資：京都來回（京阪＋地鐵約 ¥1,460）、神戶來回（阪神＋地鐵約 ¥1,600）、池田杯麵館來回（阪急約 ¥1,000），每天車資都遠低於鐵路周遊券門檻！",
           "iPhone 可直接在 Apple Wallet 加入數位 ICOCA / Suica 信用卡儲值，免排隊買票。",
-          "神戶日（1/10）強烈建議在三宮站現場加買「Port Liner＋神戶動物王國門票套票」，等於 Port Liner 來回免費！"
+          "神戶日（1/10）強烈建議搭配「阪神＋Port Liner＋神戶動物王國 全包套票（¥3,000）」或三宮站「Port Liner 套票（¥2,400）」最省錢！"
         ]
       },
       {
         badge: "神戶日隱藏優惠",
         badgeType: "daily",
-        title: "神戶動物王國＋Port Liner 套票",
-        price: "同門票價（送來回車資！）",
-        summary: "1/10 神戶日於三宮站 Port Liner 窗口現場購買，直接現省 ¥580/人！",
+        title: "神戶動物王國＋交通套票（兩種可選）",
+        price: "¥3,000（含阪神）｜¥2,400（含單軌）",
+        summary: "1/10 神戶日必買！在阪神大阪難波站買全包版省最多，或在三宮站買單軌版等於 Port Liner 免費搭！",
         points: [
-          "包含神戶動物王國入園門票＋三宮 ⇄ 計算科學中心 Port Liner 來回車票。",
-          "票價幾乎等同原價入園券，買這組等於單軌電車免費搭。"
+          "【最省全包版 ¥3,000】於「阪神大阪難波站東特急券窗口」購買，含阪神難波往返＋Port Liner 往返＋動物王國入園，比單買再省 ¥240／人（成人）。",
+          "【三宮現場版 ¥2,400】於三宮站 Port Liner 窗口購買「Port Liner 往返＋入園券」，票價等同單買門票，直接省下單軌來回車資！",
+          "💡 65 歲以上敬老票（¥1,900）於現場出示護照購買通常更划算。"
         ]
       },
       {
@@ -2658,22 +2670,23 @@ window.TRIP_DATA = {
         badgeType: "best",
         title: "ICOCA / Suica IC Card (Pay-as-you-go)",
         price: "Pay per ride",
-        summary: "Without Nagoya & Nara, tapping ICOCA is cheaper and far more flexible than any rail pass!",
+        summary: "Across Osaka, Kyoto & Kobe, tapping ICOCA is cheaper and far more flexible than any rail pass!",
         points: [
           "Our priciest transit days—Kobe (~¥1,600), Kyoto (~¥1,460), and Ikeda (~¥1,000)—are all well below rail pass break-even prices.",
           "iPhone users can add digital ICOCA/Suica in Apple Wallet and reload with a credit card.",
-          "On Kobe Day (Jan 10), grab the Port Liner + Kobe Animal Kingdom combo ticket at Sannomiya Stn for a FREE monorail round trip!"
+          "On Kobe Day (Jan 10), pair ICOCA with the Hanshin + Port Liner + Kobe Animal Kingdom combo (¥3,000) or Sannomiya Port Liner combo (¥2,400)!"
         ]
       },
       {
         badge: "Kobe Day Deal",
         badgeType: "daily",
-        title: "Kobe Animal Kingdom + Port Liner Combo",
-        price: "Same as admission (Free ride!)",
-        summary: "Buy at Sannomiya Port Liner counter on Jan 10 to save ¥580/person!",
+        title: "Kobe Animal Kingdom + Transit Combo (2 Options)",
+        price: "¥3,000 (w/ Hanshin) | ¥2,400 (Port Liner)",
+        summary: "Must-buy on Sun Jan 10! Full Hanshin combo saves the most, or grab the Sannomiya Port Liner combo for a free monorail round trip!",
         points: [
-          "Bundles Animal Kingdom admission + round-trip Port Liner ride between Sannomiya and K-Computer Mae.",
-          "Essentially makes the monorail ride free!"
+          "[Best Value ¥3,000] Buy at Osaka-Namba Stn East ticket counter: bundles Hanshin round-trip + Port Liner round-trip + Animal Kingdom entry (saves ¥240/adult).",
+          "[Sannomiya Counter ¥2,400] Bundles Port Liner round-trip + Animal Kingdom admission for the same price as entry alone!",
+          "💡 Seniors 65+ (¥1,900 admission with passport) usually save more buying the senior ticket directly."
         ]
       },
       {

@@ -1242,6 +1242,15 @@ button {
   margin-top: 2px;
 }
 
+.shop-controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
 .shop-mode-switch {
   display: inline-flex;
   gap: 6px;
@@ -1249,7 +1258,6 @@ button {
   border-radius: 14px;
   background: var(--surface-soft);
   border: 1px solid var(--border);
-  margin-bottom: 14px;
 }
 
 .shop-mode-btn {
@@ -1371,6 +1379,69 @@ button {
 .konbini-card:hover {
   transform: translateY(-3px);
   box-shadow: var(--shadow);
+}
+
+.konbini-card.is-eaten {
+  border-color: #C4DEC9;
+  background: #F8FBF9;
+}
+
+.konbini-card.is-eaten .konbini-img-wrap img {
+  opacity: 0.72;
+}
+
+.eaten-toggle-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  border: 1px solid #D8D1C4;
+  background: rgba(255, 255, 255, 0.94);
+  color: #5C6470;
+  font-size: 0.74rem;
+  font-weight: 800;
+  padding: 4px 9px;
+  border-radius: 999px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: all 0.15s ease;
+}
+
+.eaten-toggle-btn:hover {
+  border-color: var(--matcha);
+  color: var(--matcha);
+}
+
+.eaten-toggle-btn.is-eaten {
+  background: var(--matcha);
+  border-color: var(--matcha);
+  color: #FFFFFF;
+}
+
+.btn-eaten-modal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 11px;
+  border: 1.5px solid #C6DFCE;
+  background: #F3F8F5;
+  color: var(--matcha);
+  font-size: 0.9rem;
+  font-weight: 800;
+  transition: all 0.15s ease;
+}
+
+.btn-eaten-modal:hover {
+  border-color: var(--matcha);
+  background: #E6F3EC;
+}
+
+.btn-eaten-modal.is-eaten {
+  background: var(--matcha);
+  border-color: var(--matcha);
+  color: #FFFFFF;
 }
 
 .konbini-img-wrap {
@@ -1681,9 +1752,40 @@ button {
 
 .checklist-header {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
+  gap: 8px;
   margin-bottom: 12px;
+}
+
+.checklist-header-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hide-done-btn {
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--ink-muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 5px 11px;
+  border-radius: 999px;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.hide-done-btn:hover {
+  border-color: var(--indigo);
+  color: var(--indigo);
+}
+
+.hide-done-btn.active {
+  background: var(--indigo);
+  border-color: var(--indigo);
+  color: #FFFFFF;
 }
 
 .panel-card h2 {
