@@ -929,7 +929,7 @@
 
       const numIcon = window.L.divIcon({
         className: "",
-        html: `<div class="map-pin-num">${idx + 1}</div>`,
+        html: `<div class="map-pin-num${stop.meal ? " is-meal" : ""}">${idx + 1}</div>`,
         iconSize: [28, 28],
         iconAnchor: [14, 14]
       });
@@ -1000,9 +1000,9 @@
             const mealClass = mealType ? ` is-meal-${mealType}` : "";
             const mealPill =
               mealType === "lunch"
-                ? `<span class="stop-meal-pill lunch">${state.lang === "zh" ? "☀️ 午餐" : "☀️ Lunch"}</span>`
+                ? `<span class="stop-meal-pill lunch">${state.lang === "zh" ? "🍽️ 午餐" : "🍽️ Lunch"}</span>`
                 : mealType === "dinner"
-                ? `<span class="stop-meal-pill dinner">${state.lang === "zh" ? "🌙 晚餐" : "🌙 Dinner"}</span>`
+                ? `<span class="stop-meal-pill dinner">${state.lang === "zh" ? "🍽️ 晚餐" : "🍽️ Dinner"}</span>`
                 : "";
             return `
               ${renderTransitRow(stop.transitBefore)}

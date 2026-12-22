@@ -846,22 +846,16 @@ button {
   color: var(--matcha);
 }
 
-.route-node.is-meal-lunch {
-  background: #FFF9EC;
-  border-color: #F0D49B;
-}
-
-.route-node.is-meal-lunch .route-node-num {
-  background: #D97706;
-}
-
+.route-node.is-meal-lunch,
 .route-node.is-meal-dinner {
-  background: #FFF4F1;
-  border-color: #F0C6BA;
+  background: #F3F8F5;
+  border-color: #D5E5DC;
+  color: #1F3D2E;
 }
 
+.route-node.is-meal-lunch .route-node-num,
 .route-node.is-meal-dinner .route-node-num {
-  background: #C84B31;
+  background: var(--matcha);
 }
 
 .route-leaflet-box {
@@ -893,6 +887,10 @@ button {
   font-size: 13px;
   border: 2.5px solid #fff;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.map-pin-num.is-meal {
+  background: var(--matcha);
 }
 
 .map-pin-hotel {
@@ -1038,43 +1036,27 @@ button {
   transform: translateY(-1px);
 }
 
-/* Lunch & Dinner Visual Distinction */
-.stop-row.is-meal-lunch {
-  background: #FFF9EC;
-  border-color: #F0D49B;
-  border-left: 4px solid #D97706;
-  padding-left: 15px;
-}
-
-.stop-row.is-meal-lunch:hover {
-  border-color: #E0B25A;
-  border-left-color: #D97706;
-  box-shadow: 0 5px 16px rgba(217, 119, 6, 0.12);
-}
-
-.stop-row.is-meal-lunch .stop-num-dot {
-  background: #D97706;
-}
-
-.stop-row.is-meal-lunch .stop-time-col {
-  color: #B45309;
-}
-
+/* Unified Calm Matcha Meal Card Distinction */
+.stop-row.is-meal-lunch,
 .stop-row.is-meal-dinner {
-  background: #FFF4F1;
-  border-color: #F0C6BA;
-  border-left: 4px solid #C84B31;
-  padding-left: 15px;
+  background: #F3F8F5;
+  border-color: #D5E5DC;
 }
 
+.stop-row.is-meal-lunch:hover,
 .stop-row.is-meal-dinner:hover {
-  border-color: #DF9E8C;
-  border-left-color: #C84B31;
-  box-shadow: 0 5px 16px rgba(200, 75, 49, 0.12);
+  border-color: #AFCBBC;
+  box-shadow: 0 5px 16px rgba(47, 107, 79, 0.09);
 }
 
+.stop-row.is-meal-lunch .stop-num-dot,
 .stop-row.is-meal-dinner .stop-num-dot {
-  background: #C84B31;
+  background: var(--matcha);
+}
+
+.stop-row.is-meal-lunch .stop-time-col,
+.stop-row.is-meal-dinner .stop-time-col {
+  color: var(--matcha);
 }
 
 .stop-meal-pill {
@@ -1082,21 +1064,13 @@ button {
   align-items: center;
   gap: 3px;
   font-size: 0.72rem;
-  font-weight: 800;
+  font-weight: 700;
   padding: 2px 8px;
   border-radius: 999px;
   line-height: 1.3;
   white-space: nowrap;
-}
-
-.stop-meal-pill.lunch {
-  background: #FDECC8;
-  color: #9A4E04;
-}
-
-.stop-meal-pill.dinner {
-  background: #FCE0D8;
-  color: #9F2E1A;
+  background: #E2F0E8;
+  color: #24573F;
 }
 
 .stop-num-dot {
