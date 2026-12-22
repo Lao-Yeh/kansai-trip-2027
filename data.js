@@ -285,6 +285,7 @@ window.TRIP_DATA = {
             steps: [{ mode: "walk", zh: "🚶 步行 4–6 分（飯店周邊超市）", en: "🚶 Walk 4–6m (nearby supermarkets)" }]
           },
           name: { zh: "周邊超市採買", en: "Nearby Supermarket Run" },
+          meal: "lunch",
           jpName: "イズミヤ天下茶屋店 / スーパー玉出 岸里店 等",
           checklist: {
             key: "day1_supermarket",
@@ -420,6 +421,10 @@ window.TRIP_DATA = {
                 ]
               }
             ]
+          },
+          externalLink: {
+            url: "https://www.osaka-chikagai.jp/nanbwalk/",
+            label: { zh: "🏬 開啟難波地下街官方網站", en: "🏬 Open Namba Walk Official Site" }
           },
           mapQuery: "なんばウォーク 大阪"
         },
@@ -789,6 +794,7 @@ window.TRIP_DATA = {
             steps: [{ mode: "walk", zh: "🚶 出寺門順路下坡步行 4 分", en: "🚶 Walk 4m downhill from temple gate" }]
           },
           name: { zh: "三年坂・二年坂・八坂之塔", en: "Sannenzaka, Ninenzaka & Yasaka Pagoda" },
+          meal: "lunch",
           jpName: "産寧坂・二年坂・法観寺 八坂の塔",
           hours: { zh: "全天開放（沿街店家多至 17:30–18:00）", en: "Open 24h (Shops ~17:30–18:00)" },
           desc: {
@@ -1094,6 +1100,10 @@ window.TRIP_DATA = {
               }
             ]
           },
+          externalLink: {
+            url: "https://www.nambaparks.com/",
+            label: { zh: "🏬 開啟 Namba Parks 官方網站", en: "🏬 Open Namba Parks Official Site" }
+          },
           mapQuery: "なんばパークス 大阪"
         },
         {
@@ -1226,7 +1236,7 @@ window.TRIP_DATA = {
             time: "18:45 – 18:50",
             steps: [{ mode: "walk", zh: "🚶 步行 2–3 分（就在通天閣旁）", en: "🚶 Walk 2–3m (right beside Tsutenkaku)" }]
           },
-          name: { zh: "藏壽司 新世界通天閣店", en: "Kura Sushi Shinsekai Tsutenkaku" },
+          name: { zh: "藏壽司（新世界通天閣店）", en: "Kura Sushi (Shinsekai Tsutenkaku)" },
           meal: "dinner",
           jpName: "くら寿司 新世界通天閣店（浪速区恵美須東2-6-3 2F）",
           hours: { zh: "11:00 – 24:00（全年無休）", en: "11:00 – 24:00 (Daily)" },
@@ -1299,6 +1309,10 @@ window.TRIP_DATA = {
             zh: "緊鄰海遊館的港灣複合商場，2 樓有昭和復古「難波美食小巷」、美食街與伴手禮小店，外頭就是天保山大摩天輪。",
             en: "Harborfront mall right next to Kaiyukan with retro Naniwa food alley, souvenir shops & Ferris wheel outside."
           },
+          externalLink: {
+            url: "https://www.kaiyukan.com/thv/marketplace/",
+            label: { zh: "🏬 開啟天保山購物中心官方網站", en: "🏬 Open Tempozan Market Place Official Site" }
+          },
           mapQuery: "天保山マーケットプレース"
         },
         {
@@ -1312,7 +1326,7 @@ window.TRIP_DATA = {
               { mode: "walk", zh: "🚶 步行 3 分（本町站 3 號出口）", en: "🚶 Walk 3m (Hommachi Exit 3)" }
             ]
           },
-          name: { zh: "名代 宇奈とと 本町店", en: "Nadai Unatoto Hommachi" },
+          name: { zh: "名代 宇奈とと（本町店）", en: "Nadai Unatoto (Hommachi)" },
           meal: "dinner",
           jpName: "名代 宇奈とと 本町店（大阪市中央区安土町3-4-2）",
           hours: { zh: "平日 11:00 – 23:00（全天無午休）", en: "Weekdays 11:00 – 23:00 (No afternoon break)" },
@@ -1464,6 +1478,10 @@ window.TRIP_DATA = {
               }
             ]
           },
+          externalLink: {
+            url: "https://shinsaibashi.parco.jp/",
+            label: { zh: "🏬 開啟心齋橋 PARCO 官方網站", en: "🏬 Open Shinsaibashi PARCO Official Site" }
+          },
           mapQuery: "心斎橋PARCO"
         },
         {
@@ -1506,6 +1524,10 @@ window.TRIP_DATA = {
             ]
           },
           tip: { zh: "大丸本館與隔壁「心齋橋 PARCO」有室內連通道直接相通，完全免吹風！", en: "Directly connected indoors to neighboring Shinsaibashi PARCO!" },
+          externalLink: {
+            url: "https://www.daimaru.co.jp/shinsaibashi/",
+            label: { zh: "🏬 開啟大丸心齋橋官方網站", en: "🏬 Open Daimaru Shinsaibashi Official Site" }
+          },
           mapQuery: "大丸心斎橋店 本館"
         },
         {
@@ -1623,6 +1645,10 @@ window.TRIP_DATA = {
               }
             ]
           },
+          externalLink: {
+            url: "https://qs-mall.jp/abeno/",
+            label: { zh: "🏬 開啟阿倍野 Q's Mall 官方網站", en: "🏬 Open Abeno Q's Mall Official Site" }
+          },
           mapQuery: "あべのキューズモール"
         },
         {
@@ -1682,6 +1708,13 @@ window.TRIP_DATA = {
             en: "250+ brands during Winter Sales with light Thursday crowds! Grab tourist coupons at Info Center. (⚠️ Neighboring Seacle mall & Ferris wheel closed Oct 31, 2026.)"
           },
           tip: { zh: "想逛更多在地大型商場可搭接駁巴士約 15 分至「永旺夢樂城臨空泉南（AEON Mall）」；海邊風大記得穿防風外套。", en: "Optional nearby mall: AEON Mall Rinku Sennan (~15m bus). Bring a windproof coat by the sea!" },
+          externalLink: {
+            url: {
+              zh: "https://www.premiumoutlets.co.jp/rinku/",
+              en: "https://www.premiumoutlets.co.jp/en/rinku/"
+            },
+            label: { zh: "🏬 開啟臨空城 Outlet 官方網站", en: "🏬 Open Rinku Premium Outlets Official Site" }
+          },
           mapQuery: "りんくうプレミアム・アウトレット"
         },
         {
