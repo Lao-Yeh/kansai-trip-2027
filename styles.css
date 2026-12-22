@@ -846,6 +846,24 @@ button {
   color: var(--matcha);
 }
 
+.route-node.is-meal-lunch {
+  background: #FFF9EC;
+  border-color: #F0D49B;
+}
+
+.route-node.is-meal-lunch .route-node-num {
+  background: #D97706;
+}
+
+.route-node.is-meal-dinner {
+  background: #FFF4F1;
+  border-color: #F0C6BA;
+}
+
+.route-node.is-meal-dinner .route-node-num {
+  background: #C84B31;
+}
+
 .route-leaflet-box {
   width: 100%;
   height: 280px;
@@ -1018,6 +1036,67 @@ button {
   border-color: #BCC8D9;
   box-shadow: 0 5px 16px rgba(27, 54, 93, 0.07);
   transform: translateY(-1px);
+}
+
+/* Lunch & Dinner Visual Distinction */
+.stop-row.is-meal-lunch {
+  background: #FFF9EC;
+  border-color: #F0D49B;
+  border-left: 4px solid #D97706;
+  padding-left: 15px;
+}
+
+.stop-row.is-meal-lunch:hover {
+  border-color: #E0B25A;
+  border-left-color: #D97706;
+  box-shadow: 0 5px 16px rgba(217, 119, 6, 0.12);
+}
+
+.stop-row.is-meal-lunch .stop-num-dot {
+  background: #D97706;
+}
+
+.stop-row.is-meal-lunch .stop-time-col {
+  color: #B45309;
+}
+
+.stop-row.is-meal-dinner {
+  background: #FFF4F1;
+  border-color: #F0C6BA;
+  border-left: 4px solid #C84B31;
+  padding-left: 15px;
+}
+
+.stop-row.is-meal-dinner:hover {
+  border-color: #DF9E8C;
+  border-left-color: #C84B31;
+  box-shadow: 0 5px 16px rgba(200, 75, 49, 0.12);
+}
+
+.stop-row.is-meal-dinner .stop-num-dot {
+  background: #C84B31;
+}
+
+.stop-meal-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.stop-meal-pill.lunch {
+  background: #FDECC8;
+  color: #9A4E04;
+}
+
+.stop-meal-pill.dinner {
+  background: #FCE0D8;
+  color: #9F2E1A;
 }
 
 .stop-num-dot {
@@ -1686,6 +1765,19 @@ button {
 .check-item.done .check-item-text {
   opacity: 0.55;
   text-decoration: line-through;
+}
+
+.check-cat-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--indigo);
+  background: #E8EEF7;
+  border-radius: 6px;
+  padding: 1px 7px;
+  margin-right: 6px;
+  vertical-align: 1px;
+  white-space: nowrap;
 }
 
 .check-item-actions {

@@ -431,6 +431,7 @@ window.TRIP_DATA = {
             steps: [{ mode: "walk", zh: "🚶 步行 4 分", en: "🚶 Walk 4m" }]
           },
           name: { zh: "道頓堀（晚餐＆夜景）", en: "Dotonbori (Dinner & Night View)" },
+          meal: "dinner",
           jpName: "道頓堀",
           hours: { zh: "全天開放（餐廳多至 22:00–24:00）", en: "Open 24h (Dining ~22:00–24:00)" },
           spotList: {
@@ -608,6 +609,7 @@ window.TRIP_DATA = {
             ]
           },
           name: { zh: "薩利亞 Saizeriya（梅田中心大廈店）", en: "Saizeriya (Umeda Center Bldg)" },
+          meal: "lunch",
           jpName: "サイゼリヤ 梅田センタービル店（北区中崎西2-4-12 B1F）",
           hours: { zh: "10:00 – 23:00", en: "10:00 – 23:00" },
           desc: {
@@ -698,6 +700,7 @@ window.TRIP_DATA = {
             steps: [{ mode: "walk", zh: "🚶 步行 4 分至梅田 EST FOODHALL", en: "🚶 Walk 4m to Umeda EST FOODHALL" }]
           },
           name: { zh: "晚餐：蔥燒やまもと（梅田 EST 店）", en: "Dinner: Negiyaki Yamamoto (Umeda EST)" },
+          meal: "dinner",
           jpName: "ねぎ焼 やまもと 梅田エスト店（EST FOODHALL）",
           hours: { zh: "11:30 – 21:00（L.O. 21:00）", en: "11:30 – 21:00 (L.O. 21:00)" },
           desc: {
@@ -886,6 +889,7 @@ window.TRIP_DATA = {
             ]
           },
           name: { zh: "晚餐：岸里周邊超市／超商", en: "Dinner: Kishinosato Supermarket / Konbini" },
+          meal: "dinner",
           jpName: "イズミヤ天下茶屋店 / 玉出 / 超商",
           hours: { zh: "Izumiya 09:00–24:00｜超商 24H", en: "Izumiya 09:00–24:00 | Konbini 24H" },
           desc: {
@@ -975,6 +979,7 @@ window.TRIP_DATA = {
             ]
           },
           name: { zh: "神戶港夜景 ＆ 三宮商店街小吃（晚餐）", en: "Kobe Harborland Sunset & Sannomiya Street Snacks (Dinner)" },
+          meal: "dinner",
           jpName: "神戸ハーバーランド umie・メリケンパーク・三宮センター街",
           hours: { zh: "商場 10:00 – 21:00", en: "Malls 10:00 – 21:00" },
           desc: {
@@ -1128,6 +1133,7 @@ window.TRIP_DATA = {
             steps: [{ mode: "walk", zh: "🚶 往東步行 5–6 分至なんさん通り", en: "🚶 Walk 5–6m east to Nansan-dori" }]
           },
           name: { zh: "午餐：松のや Matsunoya（なんさん通り店）", en: "Lunch: Matsunoya (Nansan-dori)" },
+          meal: "lunch",
           jpName: "松のや なんさん通り店（大阪市中央区難波千日前8-12 1F）",
           hours: { zh: "24 小時營業（全年無休）", en: "Open 24 Hours (Daily)" },
           desc: {
@@ -1250,6 +1256,7 @@ window.TRIP_DATA = {
             steps: [{ mode: "walk", zh: "🚶 步行 2–3 分（就在通天閣旁）", en: "🚶 Walk 2–3m (right beside Tsutenkaku)" }]
           },
           name: { zh: "晚餐：藏壽司 新世界通天閣店", en: "Dinner: Kura Sushi Shinsekai Tsutenkaku" },
+          meal: "dinner",
           jpName: "くら寿司 新世界通天閣店（浪速区恵美須東2-6-3 2F）",
           hours: { zh: "11:00 – 24:00（全年無休）", en: "11:00 – 24:00 (Daily)" },
           desc: {
@@ -1335,6 +1342,7 @@ window.TRIP_DATA = {
             ]
           },
           name: { zh: "晚餐：名代 宇奈とと 本町店（炭烤鰻魚飯三吃）", en: "Dinner: Nadai Unatoto Hommachi (Charcoal Unagi Hitsumabushi)" },
+          meal: "dinner",
           jpName: "名代 宇奈とと 本町店（大阪市中央区安土町3-4-2）",
           hours: { zh: "平日 11:00 – 23:00（全天無午休）", en: "Weekdays 11:00 – 23:00 (No afternoon break)" },
           desc: {
@@ -1410,6 +1418,7 @@ window.TRIP_DATA = {
             steps: [{ mode: "walk", zh: "🚶 過御堂筋步行 2 分（Seiko 斜對面）", en: "🚶 Cross Midosuji, walk 2m (across from Seiko)" }]
           },
           name: { zh: "午餐：CoCo壹番屋（中央区南船場三丁目店）", en: "Lunch: CoCo Ichibanya (Minamisenba 3-chome)" },
+          meal: "lunch",
           jpName: "カレーハウスCoCo壱番屋 中央区南船場三丁目店（中央区南船場3-11-26 1F）",
           hours: { zh: "11:00 – 22:00（L.O. 22:00）", en: "11:00 – 22:00 (L.O. 22:00)" },
           desc: {
@@ -1657,6 +1666,7 @@ window.TRIP_DATA = {
             ]
           },
           name: { zh: "晚餐：岸里周邊超市／超商", en: "Dinner: Kishinosato Supermarket / Konbini" },
+          meal: "dinner",
           jpName: "イズミヤ天下茶屋店 / 玉出 / 超商",
           hours: { zh: "Izumiya 09:00–24:00｜超商 24H", en: "Izumiya 09:00–24:00 | Konbini 24H" },
           desc: {
@@ -1731,6 +1741,7 @@ window.TRIP_DATA = {
             ]
           },
           name: { zh: "晚餐：岸里超市／超商大餐 ＆ 打包行李", en: "Dinner: Final Konbini/Supermarket Feast & Pack Luggage" },
+          meal: "dinner",
           jpName: "天下茶屋 / 岸里周邊",
           hours: { zh: "Izumiya 09:00–24:00｜超商 24H", en: "Izumiya 09:00–24:00 | Konbini 24H" },
           desc: {
@@ -3103,13 +3114,22 @@ window.TRIP_DATA = {
   },
 
   checklist: [
-    { id: "kaiyukan", zh: "官網預訂 1/12（二）10:00「大阪海遊館」最便宜 ¥2,700 門票 × 3", en: "Book 3× Kaiyukan ¥2,700 tickets (cheapest day!) for Tue Jan 12 at 10:00 AM" },
-    { id: "abeno_ticket", zh: "提前 1 天以上線上預購 1/13「阿倍野 HARUKAS 300 展望台」門票 × 3（9 折省錢！）", en: "Book 3× Abeno Harukas 300 Observatory tickets online 1+ day ahead (10% off!)" },
-    { id: "kobe_combo", zh: "1/10（日）神戶日於阪神大阪難波站買「阪神＋Port Liner＋神戶動物王國」全包套票 ¥3,000 × 3（或三宮買 ¥2,400 套票）", en: "Buy 3× Hanshin + Port Liner + Kobe Animal Kingdom combo (¥3,000) at Osaka-Namba Stn on Sun Jan 10" },
-    { id: "icoca", zh: "備妥 3 人份 ICOCA / Suica（Apple Wallet 或關西機場購買儲值）", en: "Prepare 3× ICOCA / Suica cards (Apple Wallet or KIX)" },
-    { id: "vjw", zh: "出發前填寫 Visit Japan Web（入境審查＋海關申報 QR）", en: "Complete Visit Japan Web (Immigration & Customs QR)" },
-    { id: "cash", zh: "備妥適量日幣現金（OS Drug 僅收現金、寺社香油錢、扭蛋）", en: "Prepare yen cash (OS Drug is cash-only, shrines & gachapon)" },
-    { id: "winter", zh: "1 月保暖穿搭（3–10°C：防風外套、圍巾、好走止滑鞋）", en: "January winter layers (3–10°C: windproof coat, scarf, walking shoes)" },
-    { id: "esim", zh: "備妥日本上網 eSIM / 漫遊（導航＆查車次必備）", en: "Set up Japan eSIM / roaming for Google Maps & train lookup" }
+    { id: "kaiyukan", zh: "【門票預訂】官網預購 1/12（二）10:00「大阪海遊館」最便宜 ¥2,700 門票 × 3（指定時段入場）", en: "[Tickets] Book 3× Kaiyukan ¥2,700 tickets (lowest tier!) for Tue Jan 12 at 10:00 AM" },
+    { id: "abeno_ticket", zh: "【門票預訂】提前 1 天以上線上預購 1/13「阿倍野 HARUKAS 300 展望台」門票 × 3（9 折約 ¥1,980／人）", en: "[Tickets] Book 3× Abeno Harukas 300 Observatory tickets online 1+ day ahead (~10% off)" },
+    { id: "kura_epark", zh: "【餐廳預約】1/11（週一成人之日假日）提前用 EPARK／藏壽司 App 預約「藏壽司 新世界通天閣店」18:50 晚餐", en: "[Dining] Reserve Kura Sushi Shinsekai (Mon Jan 11 holiday, 18:50) via EPARK / app" },
+    { id: "kobe_combo", zh: "【交通套票】1/10（日）神戶日於「阪神大阪難波站東特急券窗口」買阪神＋Port Liner＋神戶動物王國全包套票 ¥3,000 × 3", en: "[Transit] Buy 3× Hanshin + Port Liner + Kobe Animal Kingdom combo (¥3,000) at Osaka-Namba Stn on Sun Jan 10" },
+    { id: "hotel_checkin", zh: "【住宿確認】確認「メゾン岸里」入住方式（自助密碼／鑰匙信件）與 1/7 12:30 提早寄放行李規定", en: "[Hotel] Confirm Maison Kishinosato self check-in instructions & Jan 7 12:30 early bag drop" },
+    { id: "passport", zh: "【證件檢查】確認 3 人護照效期（6 個月以上）＋拍照備份（Seiko、百貨與藥妝免稅必帶護照正本！）", en: "[Documents] Check 3× passports (6+ months valid) & save backups (bring originals daily for Tax-Free!)" },
+    { id: "vjw", zh: "【入境手續】出發前填妥 3 人 Visit Japan Web（入境審查＋海關申報 QR Code，截圖離線備用）", en: "[Entry] Complete Visit Japan Web for all 3 travelers (screenshot Immigration & Customs QR)" },
+    { id: "flight_checkin", zh: "【機票報到】確認托運行李公斤數，出發前 24–48 小時辦理線上報到（去 1/7 10:25 抵｜回 1/15 11:30 飛）", en: "[Flights] Verify baggage allowance & check in online 24–48h ahead (In Jan 7 10:25 | Out Jan 15 11:30)" },
+    { id: "insurance", zh: "【旅遊保險】投保 3 人旅平險＋旅遊不便險（涵蓋冬季班機延誤與海外突發醫療）", en: "[Insurance] Buy travel medical & flight delay insurance for all 3 travelers" },
+    { id: "icoca", zh: "【交通卡】備妥 3 人份 ICOCA / Suica（iPhone Apple Wallet 綁卡或關西機場購買儲值，全程刷最省）", en: "[Transit] Prepare 3× ICOCA / Suica cards (Apple Wallet or KIX) for pay-as-you-go transit" },
+    { id: "cash", zh: "【日幣＆刷卡】換妥日幣現金（OS Drug、清水寺、杯麵體驗、玉出超市、扭蛋多僅收現金）＋備 2 張以上開通海外刷卡信用卡", en: "[Money] Prepare yen cash (OS Drug, Kiyomizu, Cup Noodles, Tamade & gacha) + 2+ international credit cards" },
+    { id: "esim", zh: "【日本上網】買好並設定 3 人份日本 9 天 eSIM / SIM 卡或漫遊（導航、查車次＆餐廳掃碼點餐必備）", en: "[Data] Set up 9-day Japan eSIM / SIM / roaming for all 3 phones" },
+    { id: "apps_ready", zh: "【必裝 App】下載 Google Maps、Google 翻譯（相機拍菜單）、乘換案內，並把本旅遊網站加入手機主畫面", en: "[Apps] Install Google Maps, Google Translate (camera), Japan Transit Planner & add this guide to Home Screen" },
+    { id: "winter", zh: "【1 月保暖穿搭】洋蔥式穿法（發熱衣＋防風羽絨外套、圍巾、手套、毛帽、好走止滑鞋；日本室內暖氣強）", en: "[Clothing] January 3–10°C layers (heattech, windproof coat, scarf, gloves, comfy walking shoes)" },
+    { id: "powerbank", zh: "【3C 電源】行動電源（⚠️ 必須隨身手提上機、不可托運！）、多孔快充頭與充電線（日本插頭同台灣免轉接）", en: "[Tech] Power bank (⚠️ carry-on only, never checked!), multi-port charger & cables (same Type-A plug as Taiwan)" },
+    { id: "meds_care", zh: "【藥品＆保濕】個人常備藥、腸胃／暈車藥、護唇膏、護手霜與保濕乳液（日本冬天非常乾燥！）", en: "[Health] Personal meds, stomach/motion pills, lip balm & moisturizer (very dry winter air in Japan!)" },
+    { id: "shopping_gear", zh: "【血拼裝備】摺疊購物袋（日本超市／超商袋子須付費）、輕便折疊傘、空位／折疊袋與行李秤（Outlet 採買用）", en: "[Packing] Reusable tote bags, compact umbrella, foldable duffel & luggage scale (for Day 7–8 shopping)" }
   ]
 };

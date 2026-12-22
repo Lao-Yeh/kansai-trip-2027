@@ -2,12 +2,56 @@
   const DATA = window.TRIP_DATA;
   const JP_HOTEL_ADDRESS = "〒557-0041 大阪府大阪市西成区岸里2丁目5-1 メゾン岸里";
 
+  const LEGACY_CHECKLIST_ZH = {
+    kaiyukan: "官網預訂 1/12（二）10:00「大阪海遊館」最便宜 ¥2,700 門票 × 3",
+    abeno_ticket: "提前 1 天以上線上預購 1/13「阿倍野 HARUKAS 300 展望台」門票 × 3（9 折省錢！）",
+    kobe_combo: "1/10（日）神戶日於阪神大阪難波站買「阪神＋Port Liner＋神戶動物王國」全包套票 ¥3,000 × 3（或三宮買 ¥2,400 套票）",
+    icoca: "備妥 3 人份 ICOCA / Suica（Apple Wallet 或關西機場購買儲值）",
+    vjw: "出發前填寫 Visit Japan Web（入境審查＋海關申報 QR）",
+    cash: "備妥適量日幣現金（OS Drug 僅收現金、寺社香油錢、扭蛋）",
+    winter: "1 月保暖穿搭（3–10°C：防風外套、圍巾、好走止滑鞋）",
+    esim: "備妥日本上網 eSIM / 漫遊（導航＆查車次必備）"
+  };
+
+  function loadDismissedChecklistIds() {
+    try {
+      const raw = JSON.parse(localStorage.getItem("kansai2027_dismissed_check_ids") || "[]");
+      if (Array.isArray(raw)) return raw;
+    } catch {}
+    return [];
+  }
+
+  function mergeDefaultChecklist(existingItems, dismissedIds) {
+    const dismissed = new Set(dismissedIds || []);
+    const items = Array.isArray(existingItems) ? existingItems.map((it) => ({ ...it })) : [];
+    const byId = new Map(items.map((it) => [it.id, it]));
+    let changed = false;
+
+    DATA.checklist.forEach((def) => {
+      if (dismissed.has(def.id)) return;
+      const found = byId.get(def.id);
+      if (!found) {
+        items.push({ id: def.id, zh: def.zh, en: def.en, done: false });
+        changed = true;
+      } else if (LEGACY_CHECKLIST_ZH[def.id] && found.zh === LEGACY_CHECKLIST_ZH[def.id]) {
+        found.zh = def.zh;
+        found.en = def.en;
+        changed = true;
+      }
+    });
+
+    return { items, changed };
+  }
+
   function loadChecklistItems() {
+    const dismissed = loadDismissedChecklistIds();
     const saved = localStorage.getItem("kansai2027_checklist_items_v2");
     if (saved) {
       try {
         const parsed = JSON.parse(saved);
-        if (Array.isArray(parsed)) return parsed;
+        if (Array.isArray(parsed)) {
+          return mergeDefaultChecklist(parsed, dismissed).items;
+        }
       } catch {}
     }
     return DATA.checklist.map((item) => ({
@@ -32,6 +76,7 @@
     weatherData: null,
     editingCheckId: null,
     openMaps: {},
+    dismissedCheckIds: loadDismissedChecklistIds(),
     checklistItems: loadChecklistItems(),
     stopChecklists: JSON.parse(localStorage.getItem("kansai2027_stop_checklists") || "{}"),
     notes: JSON.parse(localStorage.getItem("kansai2027_notes") || "[]"),
@@ -59,6 +104,7 @@
 
   function saveState(opts = {}) {
     localStorage.setItem("kansai2027_lang", state.lang);
+    localStorage.setItem("kansai2027_dismissed_check_ids", JSON.stringify(state.dismissedCheckIds || []));
     localStorage.setItem("kansai2027_checklist_items_v2", JSON.stringify(state.checklistItems));
     localStorage.setItem("kansai2027_stop_checklists", JSON.stringify(state.stopChecklists));
     localStorage.setItem("kansai2027_notes", JSON.stringify(state.notes));
@@ -939,8 +985,9 @@
           routeNodes.push(`<button type="button" class="route-node hotel-node" data-fly-day="${day.id}" data-fly-key="hotel">🏠 ${escapeHtml(t.hotelTitle)}</button>`);
         }
         day.stops.forEach((s, idx) => {
+          const mealCls = s.meal ? ` is-meal-${s.meal}` : "";
           routeNodes.push(
-            `<button type="button" class="route-node" data-fly-day="${day.id}" data-fly-key="stop_${idx}"><span class="route-node-num">${idx + 1}</span>${escapeHtml(s.name[state.lang])}</button>`
+            `<button type="button" class="route-node${mealCls}" data-fly-day="${day.id}" data-fly-key="stop_${idx}"><span class="route-node-num">${idx + 1}</span>${escapeHtml(s.name[state.lang])}</button>`
           );
         });
         if (day.returnTransit || day.routeEndAtHotel) {
@@ -949,13 +996,22 @@
 
         const stopsHtml = day.stops
           .map((stop, idx) => {
+            const mealType = stop.meal || "";
+            const mealClass = mealType ? ` is-meal-${mealType}` : "";
+            const mealPill =
+              mealType === "lunch"
+                ? `<span class="stop-meal-pill lunch">${state.lang === "zh" ? "☀️ 午餐" : "☀️ Lunch"}</span>`
+                : mealType === "dinner"
+                ? `<span class="stop-meal-pill dinner">${state.lang === "zh" ? "🌙 晚餐" : "🌙 Dinner"}</span>`
+                : "";
             return `
               ${renderTransitRow(stop.transitBefore)}
-              <div class="stop-row" data-day="${day.id}" data-stop="${idx}" role="button" tabindex="0">
+              <div class="stop-row${mealClass}" data-day="${day.id}" data-stop="${idx}" role="button" tabindex="0">
                 <span class="stop-num-dot">${idx + 1}</span>
                 <div class="stop-row-main">
                   <div class="stop-meta-line">
                     <span class="stop-time-col">${escapeHtml(stop.time)}</span>
+                    ${mealPill}
                   </div>
                   <div class="stop-title-line">${escapeHtml(stop.name[state.lang])}</div>
                 </div>
@@ -1460,11 +1516,18 @@
           `;
         }
 
+        const formattedTextHtml = (() => {
+          const m = labelText.match(/^(【[^】]+】|\[[^\]]+\])\s*(.*)$/);
+          if (!m) return escapeHtml(labelText);
+          const tag = m[1].replace(/^[【\[]|[】\]]$/g, "");
+          return `<span class="check-cat-tag">${escapeHtml(tag)}</span>${escapeHtml(m[2])}`;
+        })();
+
         return `
           <li class="check-item ${item.done ? "done" : ""}">
             <label class="check-item-main">
               <input type="checkbox" data-check-id="${escapeHtml(item.id)}" ${item.done ? "checked" : ""} />
-              <span class="check-item-text">${escapeHtml(labelText)}</span>
+              <span class="check-item-text">${formattedTextHtml}</span>
             </label>
             <div class="check-item-actions">
               <button type="button" class="check-action-btn" data-edit-check="${escapeHtml(item.id)}">✏️ ${escapeHtml(t.editBtn)}</button>
@@ -1523,7 +1586,11 @@
 
     list.querySelectorAll("[data-del-check]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        state.checklistItems = state.checklistItems.filter((i) => i.id !== btn.dataset.delCheck);
+        const delId = btn.dataset.delCheck;
+        state.checklistItems = state.checklistItems.filter((i) => i.id !== delId);
+        if (DATA.checklist.some((d) => d.id === delId) && !state.dismissedCheckIds.includes(delId)) {
+          state.dismissedCheckIds.push(delId);
+        }
         saveState();
         renderChecklist();
       });
@@ -1847,6 +1914,7 @@
     return JSON.parse(
       JSON.stringify({
         checklistItems: state.checklistItems || [],
+        dismissedCheckIds: state.dismissedCheckIds || [],
         stopChecklists: state.stopChecklists || {},
         notes: state.notes || [],
         customKonbini: state.customKonbini || [],
@@ -1904,8 +1972,14 @@
       return;
     }
 
+    if (Array.isArray(val.dismissedCheckIds)) {
+      state.dismissedCheckIds = val.dismissedCheckIds;
+    }
+    let mergedNewDefaults = false;
     if (Array.isArray(val.checklistItems)) {
-      state.checklistItems = val.checklistItems;
+      const merged = mergeDefaultChecklist(val.checklistItems, state.dismissedCheckIds);
+      state.checklistItems = merged.items;
+      mergedNewDefaults = merged.changed;
     } else if ("checklistItems" in val && val.checklistItems === null) {
       state.checklistItems = [];
     }
@@ -1914,7 +1988,7 @@
     state.customKonbini = Array.isArray(val.customKonbini) ? val.customKonbini : [];
     syncRuntime.lastSyncAt = val.updatedAt || Date.now();
 
-    saveState({ skipCloud: true });
+    saveState({ skipCloud: !mergedNewDefaults });
     renderChecklist();
     renderNotes();
     renderKonbini();
